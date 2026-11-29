@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Partly sunny, with a high near 65. West wind 0 to 5 mph.",
-      "endTime": "2026-11-28T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Partly Sunny",
-      "startTime": "2026-11-28T13:00:00-08:00",
-      "temperature": 65,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Partly cloudy, with a low around 34. Southwest wind 0 to 5 mph.",
       "endTime": "2026-11-29T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Rain showers likely before 4am, then showers and thunderstorms. Cloudy, with a low around 31. Chance of precipitation is 90%.",
+      "detailedForecast": "Rain showers likely before 4am, then showers and thunderstorms. Cloudy, with a low around 31. Southwest wind 5 to 10 mph. Chance of precipitation is 90%. New rainfall amounts between 1 and 2 inches possible.",
       "endTime": "2026-12-01T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Showers And Thunderstorms",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Showers and thunderstorms before 4pm, then rain and snow showers. Cloudy, with a high near 44. New snow accumulation of around one inch possible.",
+      "detailedForecast": "Showers and thunderstorms before 4pm, then rain and snow showers. Cloudy, with a high near 44. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
       "endTime": "2026-12-01T18:00:00-08:00",
       "name": "Tuesday",
       "shortForecast": "Showers And Thunderstorms then Rain And Snow Showers",
@@ -126,6 +117,15 @@
       "startTime": "2026-12-04T18:00:00-08:00",
       "temperature": 24,
       "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of snow showers. Mostly sunny, with a high near 45. New snow accumulation of less than half an inch possible.",
+      "endTime": "2026-12-05T18:00:00-08:00",
+      "name": "Saturday",
+      "shortForecast": "Chance Snow Showers",
+      "startTime": "2026-12-05T06:00:00-08:00",
+      "temperature": 45,
+      "temperatureUnit": "F"
     }
   ],
   "forecast_updated_at": "2026-11-28T20:45:20+00:00",
@@ -134,7 +134,7 @@
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/P1DT12H",
+          "2026-11-28T14:00:00+00:00/P1DT10H",
           0
         ],
         [
@@ -231,7 +231,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/PT6H",
+          "2026-11-28T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -360,7 +360,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/PT3H",
+          "2026-11-28T14:00:00+00:00/PT1H",
           2936.1384
         ],
         [
@@ -573,7 +573,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/PT6H",
+          "2026-11-28T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -698,11 +698,7 @@
       "unit": "wmoUnit:degC",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/PT1H",
-          -1.1111111111111112
-        ],
-        [
-          "2026-11-28T13:00:00+00:00/PT2H",
+          "2026-11-28T14:00:00+00:00/PT1H",
           0.5555555555555556
         ],
         [
@@ -1279,10 +1275,6 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-11-28T12:00:00+00:00/PT2H",
-          12.964
-        ],
-        [
           "2026-11-28T14:00:00+00:00/PT1H",
           11.112
         ],
@@ -1583,6 +1575,6 @@
   },
   "grid_elevation_m": 2122.0176,
   "grid_id": "SGX/77,79",
-  "grid_updated_at": "2026-11-28T18:12:37+00:00",
+  "grid_updated_at": "2026-11-28T20:45:20+00:00",
   "zone": "CAZ055"
 }
