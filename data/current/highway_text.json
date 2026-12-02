@@ -3,19 +3,27 @@
     "SR 138": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
-        "text": "No traffic restrictions are reported for this area."
+        "text": "Is closed from the Jct of SR 18 (Los Angeles Co) to the Los Angeles/San Bernardino Co Line - Due to flooding - Motorists are advised to use an alternate route"
+      },
+      {
+        "area": null,
+        "text": "Is closed from 0.1 mi east to 5.5 mi east of the Jct of I 15 /at Summit Valley Rd/ (San Bernardino Co) from 2115 hrs on 12/1/26 to 0600 hrs on 12/2/26 - Due to construction - Motorists are advised to use an alternate route"
       }
     ],
     "SR 173": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
-        "text": "No traffic restrictions are reported for this area."
+        "text": "Is closed from the Jct of SR 138 /in Hesperia/ to 6.9 mi east of the Jct of SR 138 /at Lake Arrowhead Rd/ (San Bernardino Co) - Due to flooding - Motorists are advised to use an alternate route"
       }
     ],
     "SR 18": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
-        "text": "No traffic restrictions are reported for this area."
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from Burnt Mill Maint Station to Mitsubishi Plant (San Bernardino Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
       }
     ],
     "SR 189": [
@@ -35,6 +43,18 @@
       },
       {
         "area": null,
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 5 mi west of Big Pines to Big Pine Hwy (Los Angeles Co)"
+      },
+      {
+        "area": null,
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from the Los Angeles/San Bernardino Co Line to the Jct of SR 138 (San Bernardino Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
+      },
+      {
+        "area": null,
         "text": "Westbound traffic is reduced to 2 lanes from the Jct of I 405 to Bundy Dr /in Los Angeles/ (Los Angeles Co) 24 hrs a day 7 days a week - Due to construction"
       },
       {
@@ -45,12 +65,24 @@
     "SR 330": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
-        "text": "No traffic restrictions are reported for this area."
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from the Jct of SR 18 to the Upper Passing Lane (San Bernardino Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
       }
     ],
     "SR 38": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 1 mi east of Forest Fall to Big Bear Dam (San Bernardino Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
+      },
+      {
+        "area": null,
         "text": "1-way controlled traffic at various locations from Colton Ave to Lugonia Ave /in Redlands/ (San Bernardino Co) from 0700 hrs to 1500 hrs Monday thru Friday thru 11/27/26 - Due to construction"
       },
       {
