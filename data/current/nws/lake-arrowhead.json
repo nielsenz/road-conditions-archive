@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 41. North wind 5 to 10 mph.",
-      "endTime": "2026-12-05T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-05T12:00:00-08:00",
-      "temperature": 41,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Partly cloudy, with a low around 30. North wind 0 to 5 mph.",
       "endTime": "2026-12-06T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 30.",
+      "detailedForecast": "Mostly clear, with a low around 30. North wind 15 to 20 mph, with gusts as high as 30 mph.",
       "endTime": "2026-12-08T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Mostly Clear",
@@ -125,6 +116,15 @@
       "shortForecast": "Clear",
       "startTime": "2026-12-11T18:00:00-08:00",
       "temperature": 34,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 46.",
+      "endTime": "2026-12-12T18:00:00-08:00",
+      "name": "Saturday",
+      "shortForecast": "Sunny",
+      "startTime": "2026-12-12T06:00:00-08:00",
+      "temperature": 46,
       "temperatureUnit": "F"
     }
   ],
