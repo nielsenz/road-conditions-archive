@@ -3,36 +3,27 @@
     {
       "ends": "2026-12-09T16:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2026-12-08T04:00:00-08:00",
-      "headline": "Wind Advisory issued December 7 at 9:16PM PST until December 9 at 4:00PM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.16f468dcf04ae033059b3b3a8ed216de43498634.001.1",
-      "onset": "2026-12-07T21:16:00-08:00",
+      "expires": "2026-12-08T15:00:00-08:00",
+      "headline": "Wind Advisory issued December 8 at 4:57AM PST until December 9 at 4:00PM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.5991e6b7839a747950af092c46b9f8619edbe1a3.001.1",
+      "onset": "2026-12-08T04:57:00-08:00",
       "severity": "Moderate"
     }
   ],
   "forecast": [
     {
-      "detailedForecast": "Clear, with a low around 33. Northeast wind 20 to 25 mph, with gusts as high as 40 mph.",
-      "endTime": "2026-12-08T06:00:00-08:00",
-      "name": "Tonight",
-      "shortForecast": "Clear",
-      "startTime": "2026-12-07T22:00:00-08:00",
-      "temperature": 33,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Sunny, with a high near 45. North wind 20 to 25 mph, with gusts as high as 40 mph.",
       "endTime": "2026-12-08T18:00:00-08:00",
-      "name": "Tuesday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-08T06:00:00-08:00",
+      "startTime": "2026-12-08T10:00:00-08:00",
       "temperature": 45,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Clear, with a low around 35. Northeast wind 15 to 20 mph, with gusts as high as 30 mph.",
       "endTime": "2026-12-09T06:00:00-08:00",
-      "name": "Tuesday Night",
+      "name": "Tonight",
       "shortForecast": "Clear",
       "startTime": "2026-12-08T18:00:00-08:00",
       "temperature": 35,
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 54.",
+      "detailedForecast": "Sunny, with a high near 54. Northeast wind 0 to 5 mph.",
       "endTime": "2026-12-10T18:00:00-08:00",
       "name": "Thursday",
       "shortForecast": "Sunny",
@@ -136,15 +127,24 @@
       "startTime": "2026-12-14T06:00:00-08:00",
       "temperature": 47,
       "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Clear, with a low around 34.",
+      "endTime": "2026-12-15T06:00:00-08:00",
+      "name": "Monday Night",
+      "shortForecast": "Clear",
+      "startTime": "2026-12-14T18:00:00-08:00",
+      "temperature": 34,
+      "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-08T06:14:55+00:00",
+  "forecast_updated_at": "2026-12-08T08:44:36+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-08T00:00:00+00:00/P8DT6H",
+          "2026-12-08T02:00:00+00:00/P8DT4H",
           0
         ]
       ]
@@ -153,7 +153,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-08T00:00:00+00:00/PT6H",
+          "2026-12-08T02:00:00+00:00/PT4H",
           0
         ],
         [
@@ -290,7 +290,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-08T00:00:00+00:00/PT3H",
+          "2026-12-08T02:00:00+00:00/PT1H",
           1488.0336
         ],
         [
@@ -539,7 +539,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-08T00:00:00+00:00/PT6H",
+          "2026-12-08T02:00:00+00:00/PT4H",
           0
         ],
         [
@@ -671,14 +671,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2026-12-08T00:00:00+00:00/PT1H",
-          2.7777777777777777
-        ],
-        [
-          "2026-12-08T01:00:00+00:00/PT1H",
-          1.6666666666666667
-        ],
         [
           "2026-12-08T02:00:00+00:00/PT2H",
           1.1111111111111112
@@ -1133,14 +1125,6 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-08T00:00:00+00:00/PT1H",
-          48.152
-        ],
-        [
-          "2026-12-08T01:00:00+00:00/PT1H",
-          51.856
-        ],
-        [
           "2026-12-08T02:00:00+00:00/PT1H",
           57.412
         ],
@@ -1481,24 +1465,16 @@
           20.372
         ],
         [
-          "2026-12-15T00:00:00+00:00/PT3H",
-          16.668
-        ],
-        [
-          "2026-12-15T03:00:00+00:00/PT3H",
+          "2026-12-15T00:00:00+00:00/PT6H",
           24.076
         ],
         [
-          "2026-12-15T06:00:00+00:00/PT3H",
+          "2026-12-15T06:00:00+00:00/PT6H",
           29.632
         ],
         [
-          "2026-12-15T09:00:00+00:00/PT6H",
+          "2026-12-15T12:00:00+00:00/PT6H",
           27.78
-        ],
-        [
-          "2026-12-15T15:00:00+00:00/PT3H",
-          20.372
         ],
         [
           "2026-12-15T18:00:00+00:00/PT12H",
@@ -1509,6 +1485,6 @@
   },
   "grid_elevation_m": 1665.1224,
   "grid_id": "SGX/67,81",
-  "grid_updated_at": "2026-12-08T06:14:55+00:00",
+  "grid_updated_at": "2026-12-08T08:44:36+00:00",
   "zone": "CAZ055"
 }
