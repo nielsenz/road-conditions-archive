@@ -2,27 +2,18 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Clear, with a low around 36. North wind 5 to 10 mph.",
-      "endTime": "2026-12-17T06:00:00-08:00",
-      "name": "Tonight",
-      "shortForecast": "Clear",
-      "startTime": "2026-12-16T23:00:00-08:00",
-      "temperature": 36,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Sunny, with a high near 53. North wind around 10 mph.",
       "endTime": "2026-12-17T18:00:00-08:00",
-      "name": "Thursday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-17T06:00:00-08:00",
+      "startTime": "2026-12-17T08:00:00-08:00",
       "temperature": 53,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Clear, with a low around 36. North wind around 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-18T06:00:00-08:00",
-      "name": "Thursday Night",
+      "name": "Tonight",
       "shortForecast": "Clear",
       "startTime": "2026-12-17T18:00:00-08:00",
       "temperature": 36,
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 58.",
+      "detailedForecast": "Sunny, with a high near 58. Northeast wind around 5 mph.",
       "endTime": "2026-12-19T18:00:00-08:00",
       "name": "Saturday",
       "shortForecast": "Sunny",
@@ -126,15 +117,24 @@
       "startTime": "2026-12-23T06:00:00-08:00",
       "temperature": 35,
       "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Mostly clear, with a low around 24.",
+      "endTime": "2026-12-24T06:00:00-08:00",
+      "name": "Wednesday Night",
+      "shortForecast": "Mostly Clear",
+      "startTime": "2026-12-23T18:00:00-08:00",
+      "temperature": 24,
+      "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-17T06:27:43+00:00",
+  "forecast_updated_at": "2026-12-17T10:58:27+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-17T00:00:00+00:00/P4D",
+          "2026-12-17T04:00:00+00:00/P3DT20H",
           0
         ],
         [
@@ -187,7 +187,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-17T00:00:00+00:00/PT6H",
+          "2026-12-17T04:00:00+00:00/PT2H",
           0
         ],
         [
@@ -324,11 +324,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-17T00:00:00+00:00/PT3H",
-          1943.7096
-        ],
-        [
-          "2026-12-17T03:00:00+00:00/PT3H",
+          "2026-12-17T04:00:00+00:00/PT2H",
           1919.6304
         ],
         [
@@ -569,7 +565,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-17T00:00:00+00:00/P1D",
+          "2026-12-17T04:00:00+00:00/PT20H",
           0
         ],
         [
@@ -689,22 +685,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2026-12-17T00:00:00+00:00/PT1H",
-          8.88888888888889
-        ],
-        [
-          "2026-12-17T01:00:00+00:00/PT1H",
-          5.555555555555555
-        ],
-        [
-          "2026-12-17T02:00:00+00:00/PT1H",
-          4.444444444444445
-        ],
-        [
-          "2026-12-17T03:00:00+00:00/PT1H",
-          3.3333333333333335
-        ],
         [
           "2026-12-17T04:00:00+00:00/PT7H",
           2.7777777777777777
@@ -1175,7 +1155,7 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-17T00:00:00+00:00/PT5H",
+          "2026-12-17T04:00:00+00:00/PT1H",
           25.928
         ],
         [
@@ -1427,6 +1407,6 @@
   },
   "grid_elevation_m": 1665.1224,
   "grid_id": "SGX/67,81",
-  "grid_updated_at": "2026-12-17T06:27:43+00:00",
+  "grid_updated_at": "2026-12-17T10:58:27+00:00",
   "zone": "CAZ055"
 }
