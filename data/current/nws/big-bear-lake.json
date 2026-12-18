@@ -2,52 +2,52 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 57. East wind 5 to 10 mph.",
+      "detailedForecast": "Sunny, with a high near 58. East wind 5 to 10 mph.",
       "endTime": "2026-12-18T18:00:00-08:00",
-      "name": "Today",
+      "name": "This Afternoon",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-18T06:00:00-08:00",
-      "temperature": 57,
+      "startTime": "2026-12-18T13:00:00-08:00",
+      "temperature": 58,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 31. East wind around 5 mph.",
+      "detailedForecast": "Mostly clear, with a low around 32. East wind 0 to 5 mph.",
       "endTime": "2026-12-19T06:00:00-08:00",
       "name": "Tonight",
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-18T18:00:00-08:00",
-      "temperature": 31,
-      "temperatureUnit": "F"
-    },
-    {
-      "detailedForecast": "Mostly sunny, with a high near 61. East wind 0 to 5 mph.",
-      "endTime": "2026-12-19T18:00:00-08:00",
-      "name": "Saturday",
-      "shortForecast": "Mostly Sunny",
-      "startTime": "2026-12-19T06:00:00-08:00",
-      "temperature": 61,
-      "temperatureUnit": "F"
-    },
-    {
-      "detailedForecast": "Mostly clear, with a low around 32. South wind 0 to 5 mph.",
-      "endTime": "2026-12-20T06:00:00-08:00",
-      "name": "Saturday Night",
-      "shortForecast": "Mostly Clear",
-      "startTime": "2026-12-19T18:00:00-08:00",
       "temperature": 32,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 57. Southwest wind 5 to 10 mph, with gusts as high as 20 mph.",
+      "detailedForecast": "Sunny, with a high near 62. Southeast wind around 0 mph.",
+      "endTime": "2026-12-19T18:00:00-08:00",
+      "name": "Saturday",
+      "shortForecast": "Sunny",
+      "startTime": "2026-12-19T06:00:00-08:00",
+      "temperature": 62,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Mostly clear, with a low around 33. South wind around 0 mph.",
+      "endTime": "2026-12-20T06:00:00-08:00",
+      "name": "Saturday Night",
+      "shortForecast": "Mostly Clear",
+      "startTime": "2026-12-19T18:00:00-08:00",
+      "temperature": 33,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 58. Southwest wind 0 to 15 mph, with gusts as high as 35 mph.",
       "endTime": "2026-12-20T18:00:00-08:00",
       "name": "Sunday",
       "shortForecast": "Sunny",
       "startTime": "2026-12-20T06:00:00-08:00",
-      "temperature": 57,
+      "temperature": 58,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Rain and snow showers after 10pm. Mostly cloudy, with a low around 28. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+      "detailedForecast": "Rain and snow showers after 10pm. Mostly cloudy, with a low around 28. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
       "endTime": "2026-12-21T06:00:00-08:00",
       "name": "Sunday Night",
       "shortForecast": "Rain And Snow Showers",
@@ -56,7 +56,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Snow showers. Mostly cloudy, with a high near 38. New snow accumulation of less than one inch possible.",
+      "detailedForecast": "Snow showers. Partly sunny, with a high near 38. New snow accumulation of 1 to 2 inches possible.",
       "endTime": "2026-12-21T18:00:00-08:00",
       "name": "Monday",
       "shortForecast": "Snow Showers",
@@ -65,7 +65,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 12. Little or no snow accumulation expected.",
+      "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 12. New snow accumulation of less than half an inch possible.",
       "endTime": "2026-12-22T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Slight Chance Snow Showers then Partly Cloudy",
@@ -74,30 +74,30 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 32.",
+      "detailedForecast": "Sunny, with a high near 33.",
       "endTime": "2026-12-22T18:00:00-08:00",
       "name": "Tuesday",
       "shortForecast": "Sunny",
       "startTime": "2026-12-22T06:00:00-08:00",
-      "temperature": 32,
+      "temperature": 33,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 12.",
+      "detailedForecast": "Mostly clear, with a low around 11.",
       "endTime": "2026-12-23T06:00:00-08:00",
       "name": "Tuesday Night",
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-22T18:00:00-08:00",
-      "temperature": 12,
+      "temperature": 11,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 34.",
+      "detailedForecast": "Sunny, with a high near 35.",
       "endTime": "2026-12-23T18:00:00-08:00",
       "name": "Wednesday",
       "shortForecast": "Sunny",
       "startTime": "2026-12-23T06:00:00-08:00",
-      "temperature": 34,
+      "temperature": 35,
       "temperatureUnit": "F"
     },
     {
@@ -110,25 +110,25 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 43.",
+      "detailedForecast": "Sunny, with a high near 44.",
       "endTime": "2026-12-24T18:00:00-08:00",
       "name": "Thursday",
       "shortForecast": "Sunny",
       "startTime": "2026-12-24T06:00:00-08:00",
-      "temperature": 43,
+      "temperature": 44,
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 23.",
+      "detailedForecast": "Mostly clear, with a low around 22.",
       "endTime": "2026-12-25T06:00:00-08:00",
       "name": "Thursday Night",
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-24T18:00:00-08:00",
-      "temperature": 23,
+      "temperature": 22,
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-18T08:21:36+00:00",
+  "forecast_updated_at": "2026-12-18T20:20:32+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
