@@ -2,27 +2,18 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Clear, with a low around 35. North wind around 10 mph.",
-      "endTime": "2026-12-18T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Clear",
-      "startTime": "2026-12-18T02:00:00-08:00",
-      "temperature": 35,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Sunny, with a high near 54. North wind 5 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-18T18:00:00-08:00",
-      "name": "Friday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-18T06:00:00-08:00",
+      "startTime": "2026-12-18T08:00:00-08:00",
       "temperature": 54,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Mostly clear, with a low around 39. North wind 5 to 10 mph.",
       "endTime": "2026-12-19T06:00:00-08:00",
-      "name": "Friday Night",
+      "name": "Tonight",
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-18T18:00:00-08:00",
       "temperature": 39,
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly sunny, with a high near 54.",
+      "detailedForecast": "Mostly sunny, with a high near 54. South wind 5 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-20T18:00:00-08:00",
       "name": "Sunday",
       "shortForecast": "Mostly Sunny",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Rain showers after 10pm. Mostly cloudy, with a low around 36.",
+      "detailedForecast": "Rain showers after 10pm. Mostly cloudy, with a low around 36. Chance of precipitation is 90%.",
       "endTime": "2026-12-21T06:00:00-08:00",
       "name": "Sunday Night",
       "shortForecast": "Rain Showers",
@@ -125,6 +116,15 @@
       "shortForecast": "Sunny",
       "startTime": "2026-12-24T06:00:00-08:00",
       "temperature": 39,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Mostly clear, with a low around 28.",
+      "endTime": "2026-12-25T06:00:00-08:00",
+      "name": "Thursday Night",
+      "shortForecast": "Mostly Clear",
+      "startTime": "2026-12-24T18:00:00-08:00",
+      "temperature": 28,
       "temperatureUnit": "F"
     }
   ],
