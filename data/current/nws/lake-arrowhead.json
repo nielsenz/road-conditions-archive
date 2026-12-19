@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 55. North wind 5 to 10 mph.",
-      "endTime": "2026-12-18T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-18T15:00:00-08:00",
-      "temperature": 55,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Mostly clear, with a low around 40. North wind 5 to 10 mph.",
       "endTime": "2026-12-19T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Rain showers after 10pm. Mostly cloudy, with a low around 36. Chance of precipitation is 80%.",
+      "detailedForecast": "Rain showers after 10pm. Mostly cloudy, with a low around 36. South wind around 15 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
       "endTime": "2026-12-21T06:00:00-08:00",
       "name": "Sunday Night",
       "shortForecast": "Rain Showers",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Rain showers before 10am, then a chance of snow showers. Partly sunny, with a high near 41. New snow accumulation of less than one inch possible.",
+      "detailedForecast": "Rain showers before 10am, then a chance of snow showers. Partly sunny, with a high near 41. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
       "endTime": "2026-12-21T18:00:00-08:00",
       "name": "Monday",
       "shortForecast": "Chance Snow Showers",
@@ -125,6 +116,15 @@
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-24T18:00:00-08:00",
       "temperature": 28,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 45.",
+      "endTime": "2026-12-25T18:00:00-08:00",
+      "name": "Christmas Day",
+      "shortForecast": "Sunny",
+      "startTime": "2026-12-25T06:00:00-08:00",
+      "temperature": 45,
       "temperatureUnit": "F"
     }
   ],
