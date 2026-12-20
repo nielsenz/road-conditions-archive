@@ -3,23 +3,14 @@
     {
       "ends": "2026-12-22T04:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2026-12-19T22:00:00-08:00",
-      "headline": "Wind Advisory issued December 19 at 1:12PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.002.1",
+      "expires": "2026-12-20T06:15:00-08:00",
+      "headline": "Wind Advisory issued December 19 at 9:42PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.001.1",
       "onset": "2026-12-20T16:00:00-08:00",
       "severity": "Moderate"
     }
   ],
   "forecast": [
-    {
-      "detailedForecast": "Sunny, with a high near 62. North wind around 0 mph.",
-      "endTime": "2026-12-19T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-19T15:00:00-08:00",
-      "temperature": 62,
-      "temperatureUnit": "F"
-    },
     {
       "detailedForecast": "Clear, with a low around 33. Southwest wind around 0 mph.",
       "endTime": "2026-12-20T06:00:00-08:00",
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 12. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
+      "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 12. West wind 5 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
       "endTime": "2026-12-22T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Slight Chance Snow Showers then Partly Cloudy",
@@ -135,6 +126,15 @@
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-25T18:00:00-08:00",
       "temperature": 25,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 55.",
+      "endTime": "2026-12-26T18:00:00-08:00",
+      "name": "Saturday",
+      "shortForecast": "Sunny",
+      "startTime": "2026-12-26T06:00:00-08:00",
+      "temperature": 55,
       "temperatureUnit": "F"
     }
   ],
