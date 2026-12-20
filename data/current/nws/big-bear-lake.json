@@ -12,11 +12,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 58. Southwest wind 5 to 15 mph, with gusts as high as 30 mph.",
+      "detailedForecast": "Sunny, with a high near 58. Southwest wind 10 to 15 mph, with gusts as high as 30 mph.",
       "endTime": "2026-12-20T18:00:00-08:00",
       "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-20T06:00:00-08:00",
+      "startTime": "2026-12-20T08:00:00-08:00",
       "temperature": 58,
       "temperatureUnit": "F"
     },
