@@ -3,36 +3,27 @@
     {
       "ends": "2026-12-22T04:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2026-12-20T06:15:00-08:00",
-      "headline": "Wind Advisory issued December 19 at 9:42PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.001.1",
+      "expires": "2026-12-20T14:15:00-08:00",
+      "headline": "Wind Advisory issued December 20 at 5:45AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.002.1",
       "onset": "2026-12-20T16:00:00-08:00",
       "severity": "Moderate"
     }
   ],
   "forecast": [
     {
-      "detailedForecast": "Clear, with a low around 44. South wind around 10 mph.",
-      "endTime": "2026-12-20T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Clear",
-      "startTime": "2026-12-20T03:00:00-08:00",
-      "temperature": 44,
-      "temperatureUnit": "F"
-    },
-    {
-      "detailedForecast": "Sunny, with a high near 53. South wind 10 to 15 mph, with gusts as high as 30 mph.",
+      "detailedForecast": "Sunny, with a high near 53. South wind around 15 mph, with gusts as high as 30 mph.",
       "endTime": "2026-12-20T18:00:00-08:00",
-      "name": "Sunday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-20T06:00:00-08:00",
+      "startTime": "2026-12-20T08:00:00-08:00",
       "temperature": 53,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Rain showers after 10pm. Mostly cloudy, with a low around 38. South wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
       "endTime": "2026-12-21T06:00:00-08:00",
-      "name": "Sunday Night",
+      "name": "Tonight",
       "shortForecast": "Rain Showers",
       "startTime": "2026-12-20T18:00:00-08:00",
       "temperature": 38,
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 33.",
+      "detailedForecast": "Sunny, with a high near 33. Northwest wind 5 to 10 mph.",
       "endTime": "2026-12-22T18:00:00-08:00",
       "name": "Tuesday",
       "shortForecast": "Sunny",
@@ -135,6 +126,15 @@
       "shortForecast": "Sunny",
       "startTime": "2026-12-26T06:00:00-08:00",
       "temperature": 49,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Mostly clear, with a low around 36.",
+      "endTime": "2026-12-27T06:00:00-08:00",
+      "name": "Saturday Night",
+      "shortForecast": "Mostly Clear",
+      "startTime": "2026-12-26T18:00:00-08:00",
+      "temperature": 36,
       "temperatureUnit": "F"
     }
   ],
