@@ -12,15 +12,6 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "A slight chance of rain showers after 4pm. Sunny, with a high near 53. South wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-      "endTime": "2026-12-20T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Slight Chance Rain Showers",
-      "startTime": "2026-12-20T15:00:00-08:00",
-      "temperature": 53,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Rain showers. Mostly cloudy, with a low around 38. South wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
       "endTime": "2026-12-21T06:00:00-08:00",
       "name": "Tonight",
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Clear, with a low around 23.",
+      "detailedForecast": "Clear, with a low around 23. North wind 5 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-23T06:00:00-08:00",
       "name": "Tuesday Night",
       "shortForecast": "Clear",
@@ -135,6 +126,15 @@
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-26T18:00:00-08:00",
       "temperature": 35,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 49.",
+      "endTime": "2026-12-27T18:00:00-08:00",
+      "name": "Sunday",
+      "shortForecast": "Sunny",
+      "startTime": "2026-12-27T06:00:00-08:00",
+      "temperature": 49,
       "temperatureUnit": "F"
     }
   ],
