@@ -3,36 +3,27 @@
     {
       "ends": "2026-12-22T04:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2026-12-21T06:15:00-08:00",
-      "headline": "Wind Advisory issued December 20 at 9:18PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.001.1",
-      "onset": "2026-12-20T21:18:00-08:00",
+      "expires": "2026-12-21T14:30:00-08:00",
+      "headline": "Wind Advisory issued December 21 at 2:19AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.001.1",
+      "onset": "2026-12-21T02:19:00-08:00",
       "severity": "Moderate"
     }
   ],
   "forecast": [
     {
-      "detailedForecast": "Rain showers. Mostly cloudy, with a low around 30. Southwest wind 20 to 25 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
-      "endTime": "2026-12-21T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Rain Showers",
-      "startTime": "2026-12-21T01:00:00-08:00",
-      "temperature": 30,
-      "temperatureUnit": "F"
-    },
-    {
-      "detailedForecast": "Rain showers before 7am, then rain and snow showers. Mostly cloudy, with a high near 37. Southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+      "detailedForecast": "Rain and snow showers. Mostly cloudy, with a high near 37. Southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
       "endTime": "2026-12-21T18:00:00-08:00",
-      "name": "Monday",
+      "name": "Today",
       "shortForecast": "Rain And Snow Showers",
-      "startTime": "2026-12-21T06:00:00-08:00",
+      "startTime": "2026-12-21T08:00:00-08:00",
       "temperature": 37,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 12. Wind chill values as low as 1. Northwest wind 5 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
       "endTime": "2026-12-22T06:00:00-08:00",
-      "name": "Monday Night",
+      "name": "Tonight",
       "shortForecast": "Slight Chance Snow Showers then Partly Cloudy",
       "startTime": "2026-12-21T18:00:00-08:00",
       "temperature": 12,
@@ -48,7 +39,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Clear, with a low around 11. Northeast wind 10 to 15 mph, with gusts as high as 25 mph.",
+      "detailedForecast": "Clear, with a low around 11. Wind chill values as low as -3. Northeast wind 10 to 15 mph, with gusts as high as 25 mph.",
       "endTime": "2026-12-23T06:00:00-08:00",
       "name": "Tuesday Night",
       "shortForecast": "Clear",
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 37.",
+      "detailedForecast": "Sunny, with a high near 37. Northeast wind 10 to 15 mph, with gusts as high as 25 mph.",
       "endTime": "2026-12-23T18:00:00-08:00",
       "name": "Wednesday",
       "shortForecast": "Sunny",
@@ -136,19 +127,24 @@
       "startTime": "2026-12-27T06:00:00-08:00",
       "temperature": 53,
       "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Mostly clear, with a low around 24.",
+      "endTime": "2026-12-28T06:00:00-08:00",
+      "name": "Sunday Night",
+      "shortForecast": "Mostly Clear",
+      "startTime": "2026-12-27T18:00:00-08:00",
+      "temperature": 24,
+      "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-21T08:07:57+00:00",
+  "forecast_updated_at": "2026-12-21T14:48:47+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-21T02:00:00+00:00/PT4H",
-          3
-        ],
-        [
-          "2026-12-21T06:00:00+00:00/PT6H",
+          "2026-12-21T08:00:00+00:00/PT4H",
           30
         ],
         [
@@ -205,12 +201,8 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-21T02:00:00+00:00/PT4H",
-          0
-        ],
-        [
-          "2026-12-21T06:00:00+00:00/PT6H",
-          0.508
+          "2026-12-21T08:00:00+00:00/PT4H",
+          0.254
         ],
         [
           "2026-12-21T12:00:00+00:00/PT6H",
@@ -342,15 +334,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-21T02:00:00+00:00/PT1H",
-          2256.1296
-        ],
-        [
-          "2026-12-21T03:00:00+00:00/PT3H",
-          2136.3432
-        ],
-        [
-          "2026-12-21T06:00:00+00:00/PT3H",
+          "2026-12-21T08:00:00+00:00/PT1H",
           2344.2168
         ],
         [
@@ -591,11 +575,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-21T02:00:00+00:00/PT4H",
-          0
-        ],
-        [
-          "2026-12-21T06:00:00+00:00/PT6H",
+          "2026-12-21T08:00:00+00:00/PT4H",
           0
         ],
         [
@@ -723,22 +703,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2026-12-21T02:00:00+00:00/PT1H",
-          2.2222222222222223
-        ],
-        [
-          "2026-12-21T03:00:00+00:00/PT1H",
-          1.1111111111111112
-        ],
-        [
-          "2026-12-21T04:00:00+00:00/PT1H",
-          0.5555555555555556
-        ],
-        [
-          "2026-12-21T05:00:00+00:00/PT3H",
-          0
-        ],
         [
           "2026-12-21T08:00:00+00:00/PT1H",
           -0.5555555555555556
@@ -1269,30 +1233,6 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-21T02:00:00+00:00/PT1H",
-          38.892
-        ],
-        [
-          "2026-12-21T03:00:00+00:00/PT1H",
-          42.596
-        ],
-        [
-          "2026-12-21T04:00:00+00:00/PT1H",
-          46.3
-        ],
-        [
-          "2026-12-21T05:00:00+00:00/PT1H",
-          48.152
-        ],
-        [
-          "2026-12-21T06:00:00+00:00/PT1H",
-          37.04
-        ],
-        [
-          "2026-12-21T07:00:00+00:00/PT1H",
-          42.596
-        ],
-        [
           "2026-12-21T08:00:00+00:00/PT1H",
           50.004
         ],
@@ -1441,16 +1381,12 @@
           37.04
         ],
         [
-          "2026-12-23T17:00:00+00:00/PT2H",
+          "2026-12-23T17:00:00+00:00/PT3H",
           38.892
         ],
         [
-          "2026-12-23T19:00:00+00:00/PT1H",
-          37.04
-        ],
-        [
           "2026-12-23T20:00:00+00:00/PT1H",
-          33.336
+          35.188
         ],
         [
           "2026-12-23T21:00:00+00:00/PT1H",
@@ -1613,6 +1549,6 @@
   },
   "grid_elevation_m": 2122.0176,
   "grid_id": "SGX/77,79",
-  "grid_updated_at": "2026-12-21T08:07:57+00:00",
+  "grid_updated_at": "2026-12-21T14:48:47+00:00",
   "zone": "CAZ055"
 }
