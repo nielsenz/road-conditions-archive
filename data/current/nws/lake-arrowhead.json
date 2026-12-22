@@ -1,38 +1,19 @@
 {
-  "alerts": [
-    {
-      "ends": "2026-12-22T04:00:00-08:00",
-      "event": "Wind Advisory",
-      "expires": "2026-12-22T04:00:00-08:00",
-      "headline": "Wind Advisory issued December 21 at 9:43PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.bda01b4a49ce3b42bfa60f7f00d0ea6be9869e4c.005.1",
-      "onset": "2026-12-21T21:43:00-08:00",
-      "severity": "Moderate"
-    }
-  ],
+  "alerts": [],
   "forecast": [
-    {
-      "detailedForecast": "Mostly clear, with a low around 23. North wind 15 to 20 mph, with gusts as high as 35 mph.",
-      "endTime": "2026-12-22T06:00:00-08:00",
-      "name": "Tonight",
-      "shortForecast": "Mostly Clear",
-      "startTime": "2026-12-21T23:00:00-08:00",
-      "temperature": 23,
-      "temperatureUnit": "F"
-    },
     {
       "detailedForecast": "Sunny, with a high near 33. North wind 15 to 20 mph, with gusts as high as 35 mph.",
       "endTime": "2026-12-22T18:00:00-08:00",
-      "name": "Tuesday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-22T06:00:00-08:00",
+      "startTime": "2026-12-22T07:00:00-08:00",
       "temperature": 33,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Mostly clear, with a low around 23. North wind 15 to 25 mph, with gusts as high as 40 mph.",
       "endTime": "2026-12-23T06:00:00-08:00",
-      "name": "Tuesday Night",
+      "name": "Tonight",
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-22T18:00:00-08:00",
       "temperature": 23,
@@ -57,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly sunny, with a high near 41.",
+      "detailedForecast": "Mostly sunny, with a high near 41. South wind 0 to 5 mph.",
       "endTime": "2026-12-24T18:00:00-08:00",
       "name": "Thursday",
       "shortForecast": "Mostly Sunny",
@@ -135,6 +116,15 @@
       "shortForecast": "Sunny then Slight Chance Rain Showers",
       "startTime": "2026-12-28T06:00:00-08:00",
       "temperature": 48,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A slight chance of rain showers before 10pm, then a chance of rain and snow showers. Mostly cloudy, with a low around 33. New snow accumulation of 1 to 3 inches possible.",
+      "endTime": "2026-12-29T06:00:00-08:00",
+      "name": "Monday Night",
+      "shortForecast": "Chance Rain And Snow Showers",
+      "startTime": "2026-12-28T18:00:00-08:00",
+      "temperature": 33,
       "temperatureUnit": "F"
     }
   ],

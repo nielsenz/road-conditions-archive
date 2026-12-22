@@ -62,7 +62,7 @@
     },
     {
       "county": "Los Angeles",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "East",
       "elevation_ft": 2687.0,
       "id": "7-LA-138-43.457-E-",
@@ -72,8 +72,8 @@
       "lon": -118.045116,
       "raw_status": null,
       "route": "SR-138",
-      "status": "R-0",
-      "status_changed_at": "2020-01-08T01:56:31+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-22T13:14:49+00:00"
     },
     {
       "county": "Los Angeles",
@@ -223,7 +223,7 @@
       "raw_status": "-118.1307759",
       "route": "SR-2",
       "status": null,
-      "status_changed_at": "2026-03-11T17:22:15+00:00"
+      "status_changed_at": "2026-12-22T13:14:49+00:00"
     },
     {
       "county": "Los Angeles",
@@ -313,7 +313,7 @@
       "raw_status": "-117.9363729",
       "route": "SR-2",
       "status": null,
-      "status_changed_at": "2026-03-11T17:22:15+00:00"
+      "status_changed_at": "2026-12-22T13:14:49+00:00"
     },
     {
       "county": "Los Angeles",
@@ -602,7 +602,7 @@
     },
     {
       "county": "Ventura",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "North",
       "elevation_ft": 4179.0,
       "id": "7-VEN-33-38.9-N-",
@@ -612,12 +612,12 @@
       "lon": -119.366486,
       "raw_status": null,
       "route": "SR-33",
-      "status": "R-0",
-      "status_changed_at": "2026-03-11T17:22:15+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-22T13:14:49+00:00"
     },
     {
       "county": "Ventura",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "South",
       "elevation_ft": 3553.0,
       "id": "7-VEN-33-48.5-S-",
@@ -627,8 +627,8 @@
       "lon": -119.355916,
       "raw_status": null,
       "route": "SR-33",
-      "status": "R-0",
-      "status_changed_at": "2026-03-11T17:22:15+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-22T13:14:49+00:00"
     },
     {
       "county": "Ventura",
@@ -1472,7 +1472,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 4297.0,
       "id": "8-SBD-18-R17.68-N-8b",
@@ -1482,8 +1482,8 @@
       "lon": -117.29071,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-02-20T06:36:27+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T09:44:13+00:00"
     },
     {
       "county": "SBd",
@@ -1727,7 +1727,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "East",
       "elevation_ft": 6807.0,
       "id": "8-SBD-38-49.4-E-18d",
@@ -1737,12 +1737,12 @@
       "lon": -116.84387,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:13:44+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T08:03:53+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "West",
       "elevation_ft": 6807.0,
       "id": "8-SBD-38-49.4-W-13a2",
@@ -1752,12 +1752,12 @@
       "lon": -116.84387,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:13:44+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T08:03:53+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "East",
       "elevation_ft": 6781.0,
       "id": "8-SBD-38-49.5-E-19a",
@@ -1767,12 +1767,12 @@
       "lon": -116.84564,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:13:44+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T08:03:53+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "West",
       "elevation_ft": 6801.0,
       "id": "8-SBD-38-51.9-W-19b",
@@ -1782,12 +1782,12 @@
       "lon": -116.88562,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:13:44+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T08:03:53+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "West",
       "elevation_ft": 6771.0,
       "id": "8-SBD-38-55.9-W-19c",
@@ -1797,8 +1797,8 @@
       "lon": -116.94703,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:13:44+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T08:03:53+00:00"
     },
     {
       "county": "SBd",
