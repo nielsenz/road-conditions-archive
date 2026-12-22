@@ -1187,7 +1187,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 6765.0,
       "id": "8-SBD-18-37.6-N-11c",
@@ -1197,8 +1197,8 @@
       "lon": -117.03372,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:45:27+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T01:05:05+00:00"
     },
     {
       "county": "SBd",
@@ -1217,7 +1217,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 6778.0,
       "id": "8-SBD-18-44.3-N-13a",
@@ -1227,12 +1227,12 @@
       "lon": -116.97752,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:55:23+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T01:27:33+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "South",
       "elevation_ft": 6778.0,
       "id": "8-SBD-18-44.3-S-12",
@@ -1242,12 +1242,12 @@
       "lon": -116.97752,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:45:27+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T01:05:05+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "South",
       "elevation_ft": 6768.0,
       "id": "8-SBD-18-46.3-S-13b",
@@ -1257,8 +1257,8 @@
       "lon": -116.95024,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T18:55:23+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-22T01:27:33+00:00"
     },
     {
       "county": "SBd",
