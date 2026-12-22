@@ -3,23 +3,14 @@
     {
       "ends": "2026-12-22T04:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2026-12-21T22:45:00-08:00",
-      "headline": "Wind Advisory issued December 21 at 2:44PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.005.1",
-      "onset": "2026-12-21T14:44:00-08:00",
+      "expires": "2026-12-22T04:00:00-08:00",
+      "headline": "Wind Advisory issued December 21 at 9:43PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.bda01b4a49ce3b42bfa60f7f00d0ea6be9869e4c.005.1",
+      "onset": "2026-12-21T21:43:00-08:00",
       "severity": "Moderate"
     }
   ],
   "forecast": [
-    {
-      "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 39. Southwest wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
-      "endTime": "2026-12-21T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Chance Snow Showers",
-      "startTime": "2026-12-21T17:00:00-08:00",
-      "temperature": 39,
-      "temperatureUnit": "F"
-    },
     {
       "detailedForecast": "A chance of snow showers before 10pm. Partly cloudy, with a low around 12. Wind chill values as low as 1. Northwest wind 5 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
       "endTime": "2026-12-22T06:00:00-08:00",
@@ -48,7 +39,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 37. Northeast wind 10 to 15 mph, with gusts as high as 25 mph.",
+      "detailedForecast": "Sunny, with a high near 37. Wind chill values as low as -4. Northeast wind 10 to 15 mph, with gusts as high as 25 mph.",
       "endTime": "2026-12-23T18:00:00-08:00",
       "name": "Wednesday",
       "shortForecast": "Sunny",
@@ -57,7 +48,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Partly cloudy, with a low around 16.",
+      "detailedForecast": "Partly cloudy, with a low around 16. North wind 5 to 10 mph.",
       "endTime": "2026-12-24T06:00:00-08:00",
       "name": "Wednesday Night",
       "shortForecast": "Partly Cloudy",
@@ -135,6 +126,15 @@
       "shortForecast": "Mostly Clear",
       "startTime": "2026-12-27T18:00:00-08:00",
       "temperature": 24,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of snow showers after 4pm. Sunny, with a high near 51.",
+      "endTime": "2026-12-28T18:00:00-08:00",
+      "name": "Monday",
+      "shortForecast": "Sunny then Chance Snow Showers",
+      "startTime": "2026-12-28T06:00:00-08:00",
+      "temperature": 51,
       "temperatureUnit": "F"
     }
   ],
