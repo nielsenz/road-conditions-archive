@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 37. East wind 5 to 10 mph.",
-      "endTime": "2026-12-23T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-23T14:00:00-08:00",
-      "temperature": 37,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Mostly clear, with a low around 18. East wind 0 to 5 mph.",
       "endTime": "2026-12-24T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 22.",
+      "detailedForecast": "Mostly clear, with a low around 22. West wind 0 to 5 mph.",
       "endTime": "2026-12-26T06:00:00-08:00",
       "name": "Friday Night",
       "shortForecast": "Mostly Clear",
@@ -125,6 +116,15 @@
       "shortForecast": "Chance Snow Showers",
       "startTime": "2026-12-29T18:00:00-08:00",
       "temperature": 24,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of snow showers before 10am, then a chance of rain and snow showers between 10am and 4pm, then rain and snow showers likely. Mostly cloudy, with a high near 45. Little or no snow accumulation expected.",
+      "endTime": "2026-12-30T18:00:00-08:00",
+      "name": "Wednesday",
+      "shortForecast": "Chance Snow Showers",
+      "startTime": "2026-12-30T06:00:00-08:00",
+      "temperature": 45,
       "temperatureUnit": "F"
     }
   ],
