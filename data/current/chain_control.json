@@ -992,7 +992,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "East",
       "elevation_ft": 5219.0,
       "id": "8-SBD-173-21.6-E-28a",
@@ -1002,12 +1002,12 @@
       "lon": -117.18947,
       "raw_status": null,
       "route": "SR-173",
-      "status": "R-2",
-      "status_changed_at": "2026-12-22T04:30:38+00:00"
+      "status": "R-0",
+      "status_changed_at": "2026-12-24T07:21:04+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "West",
       "elevation_ft": 5656.0,
       "id": "8-SBD-173-23-W-28b",
@@ -1017,8 +1017,8 @@
       "lon": -117.19645,
       "raw_status": null,
       "route": "SR-173",
-      "status": "R-2",
-      "status_changed_at": "2026-12-22T04:30:38+00:00"
+      "status": "R-0",
+      "status_changed_at": "2026-12-24T07:21:04+00:00"
     },
     {
       "county": "SBd",
@@ -1487,7 +1487,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "East",
       "elevation_ft": 5141.0,
       "id": "8-SBD-189-0-E-31",
@@ -1497,8 +1497,8 @@
       "lon": -117.2513,
       "raw_status": null,
       "route": "SR-189",
-      "status": "R-2",
-      "status_changed_at": "2026-12-22T04:30:38+00:00"
+      "status": "R-0",
+      "status_changed_at": "2026-12-24T07:21:04+00:00"
     },
     {
       "county": "SBd",
