@@ -2,20 +2,11 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 42. South wind 0 to 5 mph.",
-      "endTime": "2026-12-24T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-24T12:00:00-08:00",
-      "temperature": 42,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Partly cloudy, with a low around 30. South wind 5 to 10 mph.",
       "endTime": "2026-12-25T06:00:00-08:00",
       "name": "Tonight",
       "shortForecast": "Partly Cloudy",
-      "startTime": "2026-12-24T18:00:00-08:00",
+      "startTime": "2026-12-24T20:00:00-08:00",
       "temperature": 30,
       "temperatureUnit": "F"
     },
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 35.",
+      "detailedForecast": "Mostly clear, with a low around 35. East wind 0 to 5 mph.",
       "endTime": "2026-12-27T06:00:00-08:00",
       "name": "Saturday Night",
       "shortForecast": "Mostly Clear",
@@ -125,6 +116,15 @@
       "shortForecast": "Rain Showers Likely",
       "startTime": "2026-12-30T18:00:00-08:00",
       "temperature": 39,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Rain showers likely. Mostly cloudy, with a high near 42.",
+      "endTime": "2026-12-31T18:00:00-08:00",
+      "name": "Thursday",
+      "shortForecast": "Rain Showers Likely",
+      "startTime": "2026-12-31T06:00:00-08:00",
+      "temperature": 42,
       "temperatureUnit": "F"
     }
   ],

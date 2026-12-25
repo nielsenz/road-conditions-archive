@@ -2,20 +2,11 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 47. Southwest wind around 5 mph.",
-      "endTime": "2026-12-24T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-24T12:00:00-08:00",
-      "temperature": 47,
-      "temperatureUnit": "F"
-    },
-    {
-      "detailedForecast": "Partly cloudy, with a low around 22. Southwest wind 0 to 10 mph.",
+      "detailedForecast": "Partly cloudy, with a low around 22. Southwest wind 5 to 10 mph.",
       "endTime": "2026-12-25T06:00:00-08:00",
       "name": "Tonight",
       "shortForecast": "Partly Cloudy",
-      "startTime": "2026-12-24T18:00:00-08:00",
+      "startTime": "2026-12-24T21:00:00-08:00",
       "temperature": 22,
       "temperatureUnit": "F"
     },
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 25.",
+      "detailedForecast": "Mostly clear, with a low around 25. West wind 0 to 5 mph.",
       "endTime": "2026-12-27T06:00:00-08:00",
       "name": "Saturday Night",
       "shortForecast": "Mostly Clear",
@@ -125,6 +116,15 @@
       "shortForecast": "Rain And Snow Showers Likely",
       "startTime": "2026-12-30T18:00:00-08:00",
       "temperature": 27,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Rain and snow showers likely before 10am, then rain and snow showers likely between 10am and 4pm, then rain and snow showers likely. Mostly cloudy, with a high near 44. New snow accumulation of less than one inch possible.",
+      "endTime": "2026-12-31T18:00:00-08:00",
+      "name": "Thursday",
+      "shortForecast": "Rain And Snow Showers Likely",
+      "startTime": "2026-12-31T06:00:00-08:00",
+      "temperature": 44,
       "temperatureUnit": "F"
     }
   ],
