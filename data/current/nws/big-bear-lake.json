@@ -4,9 +4,9 @@
     {
       "detailedForecast": "Sunny, with a high near 47. Southwest wind around 5 mph.",
       "endTime": "2026-12-24T18:00:00-08:00",
-      "name": "Today",
+      "name": "This Afternoon",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-24T11:00:00-08:00",
+      "startTime": "2026-12-24T12:00:00-08:00",
       "temperature": 47,
       "temperatureUnit": "F"
     },
@@ -128,13 +128,13 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-24T18:35:17+00:00",
+  "forecast_updated_at": "2026-12-24T20:28:51+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-24T12:00:00+00:00/P4DT12H",
+          "2026-12-24T14:00:00+00:00/P4DT10H",
           0
         ],
         [
@@ -191,7 +191,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-24T12:00:00+00:00/PT6H",
+          "2026-12-24T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -320,7 +320,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-24T12:00:00+00:00/PT3H",
+          "2026-12-24T14:00:00+00:00/PT1H",
           1053.3888
         ],
         [
@@ -549,7 +549,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-24T12:00:00+00:00/PT6H",
+          "2026-12-24T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -673,14 +673,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2026-12-24T12:00:00+00:00/PT1H",
-          -7.777777777777778
-        ],
-        [
-          "2026-12-24T13:00:00+00:00/PT1H",
-          -7.222222222222222
-        ],
         [
           "2026-12-24T14:00:00+00:00/PT1H",
           -7.777777777777778
@@ -1171,11 +1163,7 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-24T12:00:00+00:00/PT1H",
-          12.964
-        ],
-        [
-          "2026-12-24T13:00:00+00:00/PT2H",
+          "2026-12-24T14:00:00+00:00/PT1H",
           11.112
         ],
         [
@@ -1503,6 +1491,6 @@
   },
   "grid_elevation_m": 2122.0176,
   "grid_id": "SGX/77,79",
-  "grid_updated_at": "2026-12-24T18:35:17+00:00",
+  "grid_updated_at": "2026-12-24T20:28:51+00:00",
   "zone": "CAZ055"
 }
