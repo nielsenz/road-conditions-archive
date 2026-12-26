@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 48. West wind 5 to 10 mph, with gusts as high as 20 mph.",
-      "endTime": "2026-12-25T18:00:00-08:00",
-      "name": "Christmas Day",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-25T12:00:00-08:00",
-      "temperature": 48,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Clear, with a low around 24. Southwest wind 0 to 5 mph.",
       "endTime": "2026-12-26T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Mostly clear, with a low around 26.",
+      "detailedForecast": "Mostly clear, with a low around 26. East wind 5 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-28T06:00:00-08:00",
       "name": "Sunday Night",
       "shortForecast": "Mostly Clear",
@@ -125,6 +116,15 @@
       "shortForecast": "Rain And Snow Showers Likely",
       "startTime": "2026-12-31T18:00:00-08:00",
       "temperature": 27,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Rain and snow showers. Mostly cloudy, with a high near 39. New snow accumulation of 1 to 3 inches possible.",
+      "endTime": "2027-01-01T18:00:00-08:00",
+      "name": "New Year's Day",
+      "shortForecast": "Rain And Snow Showers",
+      "startTime": "2027-01-01T06:00:00-08:00",
+      "temperature": 39,
       "temperatureUnit": "F"
     }
   ],
