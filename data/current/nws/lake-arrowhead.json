@@ -2,18 +2,9 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Mostly clear, with a low around 33. Southeast wind around 5 mph.",
-      "endTime": "2026-12-26T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Mostly Clear",
-      "startTime": "2026-12-26T00:00:00-08:00",
-      "temperature": 33,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Sunny, with a high near 48. South wind 5 to 15 mph, with gusts as high as 25 mph.",
       "endTime": "2026-12-26T18:00:00-08:00",
-      "name": "Saturday",
+      "name": "Today",
       "shortForecast": "Sunny",
       "startTime": "2026-12-26T06:00:00-08:00",
       "temperature": 48,
@@ -22,7 +13,7 @@
     {
       "detailedForecast": "Clear, with a low around 36. Southeast wind 5 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-27T06:00:00-08:00",
-      "name": "Saturday Night",
+      "name": "Tonight",
       "shortForecast": "Clear",
       "startTime": "2026-12-26T18:00:00-08:00",
       "temperature": 36,
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A slight chance of rain and snow showers after 4pm. Mostly sunny, with a high near 51. Chance of precipitation is 20%.",
+      "detailedForecast": "A slight chance of rain and snow showers after 4pm. Mostly sunny, with a high near 51. South wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
       "endTime": "2026-12-28T18:00:00-08:00",
       "name": "Monday",
       "shortForecast": "Mostly Sunny then Slight Chance Rain And Snow Showers",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A slight chance of rain and snow showers before 10pm, then a chance of rain and snow showers between 10pm and 4am, then a chance of rain and snow showers. Mostly cloudy, with a low around 35.",
+      "detailedForecast": "A slight chance of rain and snow showers before 10pm, then a chance of rain and snow showers between 10pm and 4am, then a chance of rain and snow showers. Mostly cloudy, with a low around 35. Chance of precipitation is 50%.",
       "endTime": "2026-12-29T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Slight Chance Rain And Snow Showers then Chance Rain And Snow Showers",
@@ -125,6 +116,15 @@
       "shortForecast": "Rain And Snow Showers",
       "startTime": "2027-01-01T06:00:00-08:00",
       "temperature": 37,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Rain and snow showers. Mostly cloudy, with a low around 29. New snow accumulation of 4 to 8 inches possible.",
+      "endTime": "2027-01-02T06:00:00-08:00",
+      "name": "Friday Night",
+      "shortForecast": "Rain And Snow Showers",
+      "startTime": "2027-01-01T18:00:00-08:00",
+      "temperature": 29,
       "temperatureUnit": "F"
     }
   ],

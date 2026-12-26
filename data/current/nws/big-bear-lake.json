@@ -2,27 +2,18 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Mostly clear, with a low around 24. North wind 5 to 10 mph.",
-      "endTime": "2026-12-26T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Mostly Clear",
-      "startTime": "2026-12-26T00:00:00-08:00",
-      "temperature": 24,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Sunny, with a high near 51. Southwest wind 5 to 15 mph, with gusts as high as 25 mph.",
       "endTime": "2026-12-26T18:00:00-08:00",
-      "name": "Saturday",
+      "name": "Today",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-26T06:00:00-08:00",
+      "startTime": "2026-12-26T07:00:00-08:00",
       "temperature": 51,
       "temperatureUnit": "F"
     },
     {
       "detailedForecast": "Clear, with a low around 25. Southwest wind 0 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-27T06:00:00-08:00",
-      "name": "Saturday Night",
+      "name": "Tonight",
       "shortForecast": "Clear",
       "startTime": "2026-12-26T18:00:00-08:00",
       "temperature": 25,
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Sunny, with a high near 52.",
+      "detailedForecast": "Sunny, with a high near 52. South wind around 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-28T18:00:00-08:00",
       "name": "Monday",
       "shortForecast": "Sunny",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A chance of snow showers after 10pm. Mostly cloudy, with a low around 28.",
+      "detailedForecast": "A chance of snow showers after 10pm. Mostly cloudy, with a low around 28. Chance of precipitation is 50%.",
       "endTime": "2026-12-29T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Chance Snow Showers",
@@ -125,6 +116,15 @@
       "shortForecast": "Rain And Snow Showers",
       "startTime": "2027-01-01T06:00:00-08:00",
       "temperature": 37,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Snow showers. Mostly cloudy, with a low around 21. New snow accumulation of 5 to 9 inches possible.",
+      "endTime": "2027-01-02T06:00:00-08:00",
+      "name": "Friday Night",
+      "shortForecast": "Snow Showers",
+      "startTime": "2027-01-01T18:00:00-08:00",
+      "temperature": 21,
       "temperatureUnit": "F"
     }
   ],
