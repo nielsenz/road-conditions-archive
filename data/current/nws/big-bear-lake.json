@@ -2,15 +2,6 @@
   "alerts": [],
   "forecast": [
     {
-      "detailedForecast": "Sunny, with a high near 51. Southwest wind 10 to 15 mph, with gusts as high as 30 mph.",
-      "endTime": "2026-12-26T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Sunny",
-      "startTime": "2026-12-26T13:00:00-08:00",
-      "temperature": 51,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Clear, with a low around 25. Southwest wind 0 to 10 mph, with gusts as high as 20 mph.",
       "endTime": "2026-12-27T06:00:00-08:00",
       "name": "Tonight",
@@ -47,7 +38,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 25. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+      "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 25. Southwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
       "endTime": "2026-12-29T06:00:00-08:00",
       "name": "Monday Night",
       "shortForecast": "Chance Snow Showers",
@@ -56,7 +47,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A chance of snow showers before 10am. Mostly sunny, with a high near 41.",
+      "detailedForecast": "A chance of snow showers before 10am. Mostly sunny, with a high near 41. Chance of precipitation is 30%.",
       "endTime": "2026-12-29T18:00:00-08:00",
       "name": "Tuesday",
       "shortForecast": "Chance Snow Showers then Mostly Sunny",
@@ -125,6 +116,15 @@
       "shortForecast": "Snow Showers",
       "startTime": "2027-01-01T18:00:00-08:00",
       "temperature": 20,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of snow showers before 4pm. Mostly sunny, with a high near 34. New snow accumulation of 1 to 3 inches possible.",
+      "endTime": "2027-01-02T18:00:00-08:00",
+      "name": "Saturday",
+      "shortForecast": "Chance Snow Showers",
+      "startTime": "2027-01-02T06:00:00-08:00",
+      "temperature": 34,
       "temperatureUnit": "F"
     }
   ],
