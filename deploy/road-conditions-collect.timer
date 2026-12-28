@@ -1,0 +1,13 @@
+[Unit]
+Description=Run road-conditions collector every 5 minutes
+
+[Timer]
+OnBootSec=45s
+OnUnitActiveSec=5min
+RandomizedDelaySec=15s
+AccuracySec=5s
+Persistent=true
+Unit=road-conditions-collect.service
+
+[Install]
+WantedBy=timers.target

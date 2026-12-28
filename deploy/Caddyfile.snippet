@@ -1,0 +1,27 @@
+# Replace roads.bigbearmap.com with your chosen subdomain.
+# Point an A (and optional AAAA) DNS record for this subdomain to your Hetzner IP.
+roads.bigbearmap.com {
+    root * /opt/road-conditions-archive/data
+
+    @readonly {
+        method GET HEAD OPTIONS
+    }
+
+    handle @readonly {
+        header Access-Control-Allow-Origin "*"
+        header Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
+        header X-Content-Type-Options "nosniff"
+
+        @current path /current/* /health.json
+        header @current Cache-Control "public, max-age=60, stale-while-revalidate=300"
+
+        @logs path /log/*
+        header @logs Cache-Control "public, max-age=300"
+
+        file_server
+    }
+
+    handle {
+        respond 405
+    }
+}

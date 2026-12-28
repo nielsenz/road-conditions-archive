@@ -1,0 +1,20 @@
+[Unit]
+Description=Collect mountain road and weather conditions
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=roadcond
+Group=roadcond
+WorkingDirectory=/opt/road-conditions-archive
+EnvironmentFile=-/etc/default/road-conditions-archive
+ExecStart=/opt/road-conditions-archive/deploy/run-collect.sh
+TimeoutStartSec=180
+Nice=10
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/road-conditions-archive

@@ -1,0 +1,32 @@
+# Hetzner Migration Guide
+
+Moves the 10-minute GitHub Actions collector to a reliable 5-minute `systemd` timer on Hetzner, serving JSON over HTTPS with CORS + 60s caching while keeping GitHub as an optional backup mirror.
+
+## 1. Point DNS
+Create an `A` (and optional `AAAA`) record for your chosen subdomain (e.g. `roads.bigbearmap.com`) pointing to your Hetzner box IP (DNS-only / grey cloud if using Cloudflare, or proxied with 60s TTL).
+
+## 2. Clone and install on Hetzner
+```bash
+sudo git clone https://github.com/nielsenz/road-conditions-archive.git /opt/road-conditions-archive
+cd /opt/road-conditions-archive
+sudo ./deploy/install.sh --domain roads.bigbearmap.com
+```
+Optional flags:
+- `--push-github`: mirror changed snapshots back to GitHub (configure a repo-scoped deploy key in `/home/roadcond/.ssh/id_ed25519` and set remote to SSH `git@github.com:nielsenz/road-conditions-archive.git`).
+- `--healthcheck-url https://hc-ping.com/<uuid>`: dead-man's ping so you only hear about it if polling ever stops.
+
+## 3. Verify live JSON
+```bash
+curl -fsS -I https://roads.bigbearmap.com/current/chain_control.json
+# Expect: HTTP/2 200, access-control-allow-origin: *, cache-control: public, max-age=60...
+```
+
+## 4. Point the sites to Hetzner (with GitHub fallback)
+In both:
+- `travel-sites/big-bear-maps/static/js/chain-status.js`
+- `travel-sites/lake-arrowhead/static/chain-status.js`
+
+Set `PRIMARY_BASE = "https://roads.bigbearmap.com/current/"` (leaving `FALLBACK_BASE` pointing at `raw.githubusercontent.com`), rebuild, and deploy.
+
+## 5. Turn off the GitHub Actions cron (only after step 3–4 are verified)
+Remove the `schedule:` block from `.github/workflows/collect.yml` (keeping `workflow_dispatch:` for manual runs).
