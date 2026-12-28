@@ -16,7 +16,7 @@
       "endTime": "2026-12-27T18:00:00-08:00",
       "name": "This Afternoon",
       "shortForecast": "Sunny",
-      "startTime": "2026-12-27T12:00:00-08:00",
+      "startTime": "2026-12-27T14:00:00-08:00",
       "temperature": 50,
       "temperatureUnit": "F"
     },
@@ -138,13 +138,13 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-27T19:37:48+00:00",
+  "forecast_updated_at": "2026-12-27T20:55:14+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-27T13:00:00+00:00/P1DT11H",
+          "2026-12-27T14:00:00+00:00/P1DT10H",
           0
         ],
         [
@@ -245,7 +245,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-27T13:00:00+00:00/PT5H",
+          "2026-12-27T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -374,7 +374,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-27T13:00:00+00:00/PT2H",
+          "2026-12-27T14:00:00+00:00/PT1H",
           1984.5528
         ],
         [
@@ -591,7 +591,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-27T13:00:00+00:00/PT5H",
+          "2026-12-27T14:00:00+00:00/PT4H",
           0
         ],
         [
@@ -715,10 +715,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2026-12-27T13:00:00+00:00/PT1H",
-          -3.888888888888889
-        ],
         [
           "2026-12-27T14:00:00+00:00/PT2H",
           -3.3333333333333335
@@ -1193,7 +1189,7 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-27T13:00:00+00:00/PT2H",
+          "2026-12-27T14:00:00+00:00/PT1H",
           14.816
         ],
         [
@@ -1505,6 +1501,6 @@
   },
   "grid_elevation_m": 2122.0176,
   "grid_id": "SGX/77,79",
-  "grid_updated_at": "2026-12-27T19:37:48+00:00",
+  "grid_updated_at": "2026-12-27T20:55:14+00:00",
   "zone": "CAZ055"
 }
