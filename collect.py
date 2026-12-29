@@ -69,6 +69,7 @@ def write_json(path, value):
         json.dump(value, f, indent=2, ensure_ascii=False, sort_keys=True)
         f.write('\n')
         temporary = Path(f.name)
+    temporary.chmod(0o644)
     temporary.replace(path)
 
 
