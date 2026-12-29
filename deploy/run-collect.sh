@@ -29,7 +29,7 @@ if [ "$PUSH_GITHUB" = "1" ]; then
             -c user.email="roadcond@nhl-cloud.local" \
             commit -m "Conditions $(date -u +%Y-%m-%dT%H:%MZ)" >/dev/null
         for attempt in 1 2 3; do
-            if git pull --rebase --quiet && git push --quiet; then
+            if git pull --rebase --autostash --quiet && git push --quiet; then
                 break
             fi
             sleep $((attempt * 5))

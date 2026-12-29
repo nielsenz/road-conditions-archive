@@ -39,7 +39,6 @@ if [ ! -d "$REPO_DIR" ]; then
     exit 1
 fi
 
-chmod +x "$REPO_DIR/deploy/run-collect.sh"
 chown -R "$SERVICE_USER:$SERVICE_USER" "$REPO_DIR"
 
 cat > /etc/default/road-conditions-archive <<EOF

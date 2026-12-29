@@ -1,8 +1,8 @@
 name: Collect conditions
 
 on:
-  schedule:
-    - cron: '*/10 * * * *'  # GitHub may start scheduled runs several minutes late
+  # Scheduled collection moved to Hetzner (nhl-cloud, 5-min systemd timer with GitHub mirror).
+  # Keep workflow_dispatch for manual runs / break-glass fallback.
   workflow_dispatch:
   push:
     paths: ['collect.py', 'tests/**', '.github/workflows/collect.yml']
