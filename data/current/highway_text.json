@@ -1,9 +1,33 @@
 {
   "routes": {
+    "SR 120": [
+      {
+        "area": "IN THE CENTRAL CALIFORNIA AREA & SIERRA NEVADA",
+        "text": "Is closed from Crane Flat to 5 mi west of the Jct of US 395 /Tioga Pass/ (Tuolumne, Mono Co) - For the winter - Motorists are advised to use an alternate route"
+      },
+      {
+        "area": "YOSEMITE NAT'L PARK",
+        "text": "For Yosenite Nat'l Park road information call 209-372-0200"
+      }
+    ],
     "SR 138": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
         "text": "No traffic restrictions are reported for this area."
+      }
+    ],
+    "SR 158": [
+      {
+        "area": "IN THE CENTRAL CALIFORNIA AREA & SIERRA NEVADA",
+        "text": "Is closed from 2.8 mi north of June Lake Village /at Power Plant/ to the North Jct of US 395 (Mono Co) - For the winter - Motorists are advised to use an alternate route"
+      },
+      {
+        "area": null,
+        "text": "Chains or snow tires are required from Gull Lake Rd to 3.5 mi north of Fire House at June Lake Village (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
       }
     ],
     "SR 173": [
@@ -46,6 +70,20 @@
         "text": "All tractor-semi trailer combinations with 3 axles or greater are prohibited from the Jct of I 210 /in La Canada-Flintridge/ to the Angeles Forest Highway (Los Angeles Co) - Alternate routes are available"
       }
     ],
+    "SR 203": [
+      {
+        "area": "IN THE CENTRAL CALIFORNIA AREA & SIERRA NEVADA",
+        "text": "Is closed from the Mammoth Mountain Inn (Mono Co) to the Mono/Madera Co Line - For the winter - Motorists are advised to use an alternate route"
+      },
+      {
+        "area": null,
+        "text": "Chains or snow tires are required from the Jct of US 395 to Mammoth Mountain Inn (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
+      }
+    ],
     "SR 330": [
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
@@ -62,6 +100,40 @@
       {
         "area": "IN THE SOUTHERN CALIFORNIA AREA",
         "text": "Is closed from 2 mi north of Crystal Lake Rd to the Jct of SR 2 (Los Angeles Co) 24 hours a day 7 days a week - Due to construction - Motorists are advised to use an alternate route"
+      }
+    ],
+    "US 395": [
+      {
+        "area": "IN THE SOUTHERN CALIFORNIA AREA",
+        "text": "No traffic restrictions are reported for this area."
+      },
+      {
+        "area": "IN THE CENTRAL CALIFORNIA AREA",
+        "text": "Chains or snow tires are required from 8 mi north of the Jct of SR 203 to the South Jct of SR 158 (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Chains or snow tires are required from 8 mi south of the Nevada State Line to the Nevada State Line"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
+      },
+      {
+        "area": null,
+        "text": "1-way controlled traffic at various locations from Cactus Flats Rd to North Halwee Rd /in Olancha/ (Inyo Co) 24 hrs a day 7 days a week - Due to emergency work"
+      },
+      {
+        "area": null,
+        "text": "A high wind advisory is in effect from the Inyo/Mono Co Line to the Nevada State Line - Travel is not recommended for campers, trailers, or permit loads"
+      },
+      {
+        "area": null,
+        "text": "A high wind prohibition is in effect from - Travel is prohibited for campers, trailers, or permit loads"
+      },
+      {
+        "area": "IN THE NORTHERN CALIFORNIA AREA",
+        "text": "No traffic restrictions are reported for this area."
       }
     ]
   }
