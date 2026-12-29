@@ -64,5 +64,13 @@ class ResortHours(unittest.TestCase):
         self.assertFalse(any('rich-text' in line for line in lines))  # hidden <var> markers
 
 
+class DistrictConfig(unittest.TestCase):
+    def test_eastern_sierra_district_9_configured(self):
+        self.assertIn('d9', collect.CHAIN_DISTRICTS)
+        self.assertTrue({'US-395', 'SR-203', 'SR-120', 'SR-158'}.issubset(collect.CLOSURE_ROUTES['d9']))
+        self.assertTrue({'395', '203', '120', '158'}.issubset(set(collect.HIGHWAY_TEXT_ROUTES)))
+        self.assertIn('mammoth-lakes', collect.NWS_LOCATIONS)
+
+
 if __name__ == '__main__':
     unittest.main()

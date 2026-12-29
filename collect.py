@@ -29,16 +29,18 @@ USER_AGENT = 'road-conditions-archive/0.1 (+https://github.com/nielsenz/road-con
 CALTRANS = 'https://cwwp2.dot.ca.gov/data'
 
 # Chain-control feeds are small and entirely mountain routes: keep every segment.
-CHAIN_DISTRICTS = ['d7', 'd8']
+CHAIN_DISTRICTS = ['d7', 'd8', 'd9']
 # Lane-closure feeds are large and statewide-ish: keep only routes the sites cover.
 CLOSURE_ROUTES = {
     'd7': {'SR-2', 'SR-39'},
     'd8': {'SR-2', 'SR-18', 'SR-38', 'SR-138', 'SR-173', 'SR-189', 'SR-330'},
+    'd9': {'US-395', 'SR-203', 'SR-120', 'SR-158', 'SR-108', 'SR-89', 'SR-168'},
 }
-HIGHWAY_TEXT_ROUTES = ['2', '18', '38', '39', '138', '173', '189', '330']
+HIGHWAY_TEXT_ROUTES = ['2', '18', '38', '39', '120', '138', '158', '173', '189', '203', '330', '395']
 NWS_LOCATIONS = {
     'big-bear-lake': (34.2439, -116.9114),
     'lake-arrowhead': (34.2483, -117.1892),
+    'mammoth-lakes': (37.6485, -118.9721),
 }
 NWS_GRID_FIELDS = ['snowfallAmount', 'snowLevel', 'probabilityOfPrecipitation',
                    'quantitativePrecipitation', 'temperature', 'windGust']

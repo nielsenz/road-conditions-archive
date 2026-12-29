@@ -1,19 +1,20 @@
 # Road conditions archive
 
-Polls public mountain road and weather sources every 10 minutes via GitHub
-Actions and commits only what changed, so git history is the archive. Built to
-back live conditions pages for Big Bear, Lake Arrowhead and the Angeles Crest
-(SR-2) and to measure how often chain controls and closures actually happen.
+Polls public mountain road and weather sources every 5 minutes on `nhl-cloud`
+(with GitHub mirroring) and commits only what changed, so git history is the
+archive. Built to back live conditions pages for Big Bear, Lake Arrowhead,
+Mammoth Lakes / Eastern Sierra (US-395) and the Angeles Crest (SR-2) and to
+measure how often chain controls and closures actually happen.
 
 ## Sources
 
 | Output | Source | Kept |
 |---|---|---|
-| `data/current/chain_control.json` | Caltrans CWWP2 chain controls, districts 7 and 8 | every segment |
+| `data/current/chain_control.json` | Caltrans CWWP2 chain controls, districts 7, 8 and 9 | every segment |
 | `data/log/chain_control/YYYY-MM.jsonl` | derived | one line per segment status change |
-| `data/current/lane_closures.json` | Caltrans CWWP2 lane closures, districts 7 and 8 | SR-2, 18, 38, 39, 138, 173, 189, 330 |
-| `data/current/highway_text.json` | roads.dot.ca.gov highway information | same routes; includes unplanned full closures |
-| `data/current/nws/<place>.json` | api.weather.gov grid, forecast, active alerts | Big Bear Lake, Lake Arrowhead |
+| `data/current/lane_closures.json` | Caltrans CWWP2 lane closures, districts 7, 8 and 9 | SR-2, 18, 38, 39, 89, 108, 120, 138, 158, 168, 173, 189, 203, 330, US-395 |
+| `data/current/highway_text.json` | roads.dot.ca.gov highway information | SR-2, 18, 38, 39, 120, 138, 158, 173, 189, 203, 330, US-395; includes unplanned full closures |
+| `data/current/nws/<place>.json` | api.weather.gov grid, forecast, active alerts | Big Bear Lake, Lake Arrowhead, Mammoth Lakes |
 | `data/current/resorts/big-bear-mountain-resort.json` | bigbearmountainresort.com/hours (server-rendered) | text of `<main>`: Snow Summit, Snow Valley, Bear Mountain open/closed and daily hours |
 | `data/health.json` | derived | per-source ok/failing, written only on state change |
 
