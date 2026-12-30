@@ -23,9 +23,9 @@
     {
       "detailedForecast": "Snow. Mostly cloudy, with a high near 32. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
       "endTime": "2026-12-29T18:00:00-08:00",
-      "name": "This Afternoon",
+      "name": "Today",
       "shortForecast": "Light Snow",
-      "startTime": "2026-12-29T12:00:00-08:00",
+      "startTime": "2026-12-29T11:00:00-08:00",
       "temperature": 32,
       "temperatureUnit": "F"
     },
@@ -153,7 +153,11 @@
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2026-12-29T17:00:00+00:00/PT1H",
+          "2026-12-29T12:00:00+00:00/PT3H",
+          25
+        ],
+        [
+          "2026-12-29T15:00:00+00:00/PT3H",
           2
         ],
         [
@@ -286,8 +290,8 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-29T17:00:00+00:00/PT1H",
-          0
+          "2026-12-29T12:00:00+00:00/PT6H",
+          0.254
         ],
         [
           "2026-12-29T18:00:00+00:00/PT6H",
@@ -415,7 +419,11 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2026-12-29T17:00:00+00:00/PT1H",
+          "2026-12-29T12:00:00+00:00/PT3H",
+          1314.6024
+        ],
+        [
+          "2026-12-29T15:00:00+00:00/PT3H",
           1373.4288
         ],
         [
@@ -648,7 +656,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2026-12-29T17:00:00+00:00/PT1H",
+          "2026-12-29T12:00:00+00:00/PT6H",
           0
         ],
         [
@@ -772,6 +780,18 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
+        [
+          "2026-12-29T12:00:00+00:00/PT2H",
+          -4.444444444444445
+        ],
+        [
+          "2026-12-29T14:00:00+00:00/PT1H",
+          -6.111111111111111
+        ],
+        [
+          "2026-12-29T15:00:00+00:00/PT2H",
+          -5.555555555555555
+        ],
         [
           "2026-12-29T17:00:00+00:00/PT1H",
           -3.888888888888889
@@ -1242,7 +1262,11 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2026-12-29T17:00:00+00:00/PT1H",
+          "2026-12-29T12:00:00+00:00/PT3H",
+          48.152
+        ],
+        [
+          "2026-12-29T15:00:00+00:00/PT3H",
           57.412
         ],
         [
@@ -1466,6 +1490,6 @@
   },
   "grid_elevation_m": 2530.1448,
   "grid_id": "REV/59,18",
-  "grid_updated_at": "2026-12-29T23:30:46+00:00",
+  "grid_updated_at": "2026-12-29T18:30:43+00:00",
   "zone": "CAZ073"
 }
