@@ -21,11 +21,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 25. Southwest wind around 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 14 to 20 inches possible.",
+      "detailedForecast": "Snow showers and a slight chance of thunderstorms. Cloudy, with a low around 25. Southwest wind around 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible.",
       "endTime": "2026-12-30T06:00:00-08:00",
-      "name": "Tonight",
-      "shortForecast": "Heavy Snow",
-      "startTime": "2026-12-29T23:00:00-08:00",
+      "name": "Overnight",
+      "shortForecast": "Snow Showers",
+      "startTime": "2026-12-30T04:00:00-08:00",
       "temperature": 25,
       "temperatureUnit": "F"
     },
@@ -147,7 +147,7 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-30T06:30:34+00:00",
+  "forecast_updated_at": "2026-12-30T11:30:49+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
