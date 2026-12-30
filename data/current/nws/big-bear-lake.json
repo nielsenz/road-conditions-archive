@@ -21,11 +21,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Rain and snow showers. Mostly cloudy, with a high near 40. Southwest wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+      "detailedForecast": "Rain showers. Mostly cloudy, with a high near 40. Southwest wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
       "endTime": "2026-12-30T18:00:00-08:00",
       "name": "Today",
-      "shortForecast": "Rain And Snow Showers",
-      "startTime": "2026-12-30T06:00:00-08:00",
+      "shortForecast": "Rain Showers",
+      "startTime": "2026-12-30T10:00:00-08:00",
       "temperature": 40,
       "temperatureUnit": "F"
     },
