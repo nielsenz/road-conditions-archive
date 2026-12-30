@@ -1,15 +1,6 @@
 {
   "alerts": [
     {
-      "ends": "2027-01-02T04:00:00-08:00",
-      "event": "Blizzard Warning",
-      "expires": "2026-12-30T16:00:00-08:00",
-      "headline": "Blizzard Warning issued December 29 at 11:06AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.35e2f6a0b44171397009a7cd72fa24b927614b59.004.1",
-      "onset": "2026-12-29T11:06:00-08:00",
-      "severity": "Extreme"
-    },
-    {
       "ends": null,
       "event": "Avalanche Warning",
       "expires": "2026-12-31T07:00:00-08:00",
@@ -17,6 +8,15 @@
       "id": "urn:oid:2.49.0.1.840.0.3c98b500339f5e2e95c6b9b308ceee328df13387.001.1",
       "onset": "2026-12-30T05:49:00-08:00",
       "severity": "Unknown"
+    },
+    {
+      "ends": "2027-01-02T04:00:00-08:00",
+      "event": "Blizzard Warning",
+      "expires": "2026-12-31T17:00:00-08:00",
+      "headline": "Blizzard Warning issued December 30 at 1:49PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.a221030ae3aa9e551495355f41554a4f0614cd22.002.1",
+      "onset": "2026-12-30T13:49:00-08:00",
+      "severity": "Extreme"
     }
   ],
   "forecast": [
