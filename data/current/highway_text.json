@@ -6,6 +6,14 @@
         "text": "Is closed from Crane Flat to 5 mi west of the Jct of US 395 /Tioga Pass/ (Tuolumne, Mono Co) - For the winter - Motorists are advised to use an alternate route"
       },
       {
+        "area": null,
+        "text": "Chains or snow tires are required from the Jctof Us 395 to 3.5 mi west of the Jct of US 395 (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Please research chain control locations as Caltrans is currently working to update chain control descriptions for consistency with quickmap.dot.ca.gov"
+      },
+      {
         "area": "YOSEMITE NAT'L PARK",
         "text": "For Yosenite Nat'l Park road information call 209-372-0200"
       }
@@ -109,11 +117,7 @@
       },
       {
         "area": "IN THE CENTRAL CALIFORNIA AREA",
-        "text": "Chains or snow tires are required from 20 mi north of Bishop (Inyo Co) to 7 mi south of Lee Vinning (Mono Co)"
-      },
-      {
-        "area": null,
-        "text": "Chains or snow tires are required from 16 mi south of Bridgeport to the Jct of SR 270 (Mono Co)"
+        "text": "Chains or snow tires are required from 20 mi north of Bishop (Inyo Co) to the Jct of SR 270 (Mono Co)"
       },
       {
         "area": null,
