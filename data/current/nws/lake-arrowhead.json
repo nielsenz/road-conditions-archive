@@ -3,9 +3,9 @@
     {
       "ends": "2027-01-02T10:00:00-08:00",
       "event": "Winter Storm Watch",
-      "expires": "2026-12-30T04:00:00-08:00",
-      "headline": "Winter Storm Watch issued December 29 at 1:06PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.795213d5a92c33b01a2ad982ab50ef8c279823b6.001.1",
+      "expires": "2026-12-30T14:30:00-08:00",
+      "headline": "Winter Storm Watch issued December 30 at 3:35AM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.8a65b8119da8572545b9a1264ab20254a0891ee6.001.1",
       "onset": "2026-12-31T16:00:00-08:00",
       "severity": "Severe"
     },
