@@ -17,15 +17,6 @@
       "id": "urn:oid:2.49.0.1.840.0.3c98b500339f5e2e95c6b9b308ceee328df13387.001.1",
       "onset": "2026-12-30T05:49:00-08:00",
       "severity": "Unknown"
-    },
-    {
-      "ends": null,
-      "event": "Avalanche Watch",
-      "expires": "2026-12-30T07:15:00-08:00",
-      "headline": "Avalanche Watch issued December 29 at 6:04AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.db75d4b4065920d930bb588928b2a20f5436b9b7.001.1",
-      "onset": "2026-12-29T06:04:00-08:00",
-      "severity": "Unknown"
     }
   ],
   "forecast": [
