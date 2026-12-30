@@ -1937,7 +1937,7 @@
     },
     {
       "county": "Inyo",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "East",
       "elevation_ft": 8293.0,
       "id": "9-INY-168-R 2.0-E-H32",
@@ -1947,8 +1947,8 @@
       "lon": -118.59413,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-0",
-      "status_changed_at": "2026-12-27T20:16:59+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-30T00:47:04+00:00"
     },
     {
       "county": "Inyo",
