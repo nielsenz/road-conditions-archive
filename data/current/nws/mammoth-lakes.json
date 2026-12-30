@@ -21,11 +21,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow. Mostly cloudy, with a high near 32. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+      "detailedForecast": "Snow. Cloudy, with a high near 32. Southwest wind around 20 mph, with gusts as high as 50 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
       "endTime": "2026-12-29T18:00:00-08:00",
-      "name": "Today",
+      "name": "This Afternoon",
       "shortForecast": "Light Snow",
-      "startTime": "2026-12-29T11:00:00-08:00",
+      "startTime": "2026-12-29T16:00:00-08:00",
       "temperature": 32,
       "temperatureUnit": "F"
     },
@@ -147,7 +147,7 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2026-12-29T18:30:43+00:00",
+  "forecast_updated_at": "2026-12-29T23:30:46+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
