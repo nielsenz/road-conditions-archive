@@ -3302,7 +3302,7 @@
     },
     {
       "county": "Mono",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "North",
       "elevation_ft": 7463.0,
       "id": "9-MNO-395-61.3-N-D62",
@@ -3312,12 +3312,12 @@
       "lon": -119.160426,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-0",
-      "status_changed_at": "2026-12-29T19:47:59+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-30T00:29:27+00:00"
     },
     {
       "county": "Mono",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "South",
       "elevation_ft": 7900.0,
       "id": "9-MNO-395-64.9-S-D63",
@@ -3327,8 +3327,8 @@
       "lon": -119.1774,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-0",
-      "status_changed_at": "2026-12-29T19:47:59+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-30T00:29:27+00:00"
     },
     {
       "county": "Mono",
