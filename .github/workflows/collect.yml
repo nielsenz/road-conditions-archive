@@ -25,10 +25,11 @@ jobs:
         run: uv run --no-project --python 3.12 python -m unittest discover -s tests
       - name: Collect
         id: collect
+        if: ${{ github.event_name == 'workflow_dispatch' }}
         run: uv run --no-project --python 3.12 python collect.py
       # Commit even when a source newly failed, so health.json records it.
       - name: Commit changes
-        if: ${{ !cancelled() }}
+        if: ${{ github.event_name == 'workflow_dispatch' && !cancelled() }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

@@ -32,6 +32,8 @@ if [ "$PUSH_GITHUB" = "1" ]; then
             if git pull --rebase --autostash --quiet && git push --quiet; then
                 break
             fi
+            # Never leave rebase conflict markers in live data/ served by Caddy.
+            git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
         done
     fi
