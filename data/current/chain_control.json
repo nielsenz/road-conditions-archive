@@ -3197,7 +3197,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "South",
       "elevation_ft": 7719.0,
       "id": "9-MNO-395-40.2-S-D39",
@@ -3207,12 +3207,12 @@
       "lon": -119.05299,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-1",
-      "status_changed_at": "2026-12-29T08:05:28+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-30T10:34:15+00:00"
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 7696.0,
       "id": "9-MNO-395-40.4-N-D40",
@@ -3222,8 +3222,8 @@
       "lon": -119.05414,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-1",
-      "status_changed_at": "2026-12-30T03:37:05+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-30T10:34:15+00:00"
     },
     {
       "county": "Mono",
