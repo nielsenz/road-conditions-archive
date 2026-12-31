@@ -129,27 +129,47 @@
       },
       {
         "area": "IN THE CENTRAL CALIFORNIA AREA",
-        "text": "Chains or snow tires are required from 17 mi north of Bishop to 25 mi north of Bishop (Mono Co)"
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 17 mi north of Bishop to 15 mi south of the Jct of SR 203 (Mono Co)"
       },
       {
         "area": null,
-        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 25 mi north of Bishop to 8 mi north of the Jct of SR 203"
+        "text": "Chains or snow tires are required from 12 mi south of the Jct of SR 203 to 4.5 mi north of the Jct of SR 203 (Mono Co)"
       },
       {
         "area": null,
-        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 8 mi north of the Jct of SR 203 to the south Jct of SR 158 (Mono Co)"
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 8 mi north of the Jct of SR 203 to the South Jct of SR 158 (Mono Co)"
       },
       {
         "area": null,
-        "text": "Chains or snow tires are required from from the south Jct of SR 158 to 8 mi north of Lee Vining (Mono Co)"
+        "text": "Chains or snow tires are required from 7 mi south of Lee Vining to the Jct of SR 167 (Mono Co)"
       },
       {
         "area": null,
-        "text": "Chains or snow tires are required from from the south Jct of SR 158 to North End Bridgeport (Mono Co)"
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 8 mi north of Lee Vining to the Jct of SR 270 (Mono Co)"
       },
       {
         "area": null,
-        "text": "Chains or snow tires are required from north end of Bridgeport (Mono Co) to the Nevada State Line"
+        "text": "Chains or snow tires are required from 1.5 mi south of Bridgeport to 3 mi north of Bridgeport (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 3 mi north of Bridgeport to 8 mi north of Bridgeport (Mono Co0"
+      },
+      {
+        "area": null,
+        "text": "Chains or snow tires are required from 3 mi south of the South Jct of SR 108 to 26 mi south of the Nevada State Line (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Chains are required on all vehicles except 4-wheel-drive vehicles with snow tires on all 4 wheels from 20 mi south of the Nevada State Line to 17 mi south of the Nevada State Line (Mono Co)"
+      },
+      {
+        "area": null,
+        "text": "Chains or snow tires are required from 14 mi south of the Nevada State Line (Mono Co) to the Nevada State Line"
+      },
+      {
+        "area": null,
+        "text": "- Large trucks with single-axle-drive towing two trailers are prohibited in chain control areas"
       },
       {
         "area": null,
@@ -161,7 +181,7 @@
       },
       {
         "area": null,
-        "text": "A high wind advisory is in effect from Bishop to the Nevada State Line - Travel is not recommended for campers, trailers, or permit loads"
+        "text": "A high wind advisory is in effect from Bishop (Inyo Co) to the Nevada State Line - Travel is not recommended for campers, trailers, or permit loads"
       },
       {
         "area": "IN THE NORTHERN CALIFORNIA AREA",

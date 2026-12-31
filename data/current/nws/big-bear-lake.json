@@ -35,15 +35,6 @@
       "id": "urn:oid:2.49.0.1.840.0.b43595f7008347c5232015a82ae2510919ce1922.001.1",
       "onset": "2027-01-01T13:00:00-08:00",
       "severity": "Severe"
-    },
-    {
-      "ends": null,
-      "event": "Special Weather Statement",
-      "expires": "2026-12-31T13:45:00-08:00",
-      "headline": "Special Weather Statement issued December 31 at 1:02PM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
-      "onset": "2026-12-31T13:02:00-08:00",
-      "severity": "Moderate"
     }
   ],
   "forecast": [
