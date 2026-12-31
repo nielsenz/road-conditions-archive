@@ -30,15 +30,6 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Rain showers likely before 4pm, then rain and snow showers. Cloudy, with a high near 42. Southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
-      "endTime": "2026-12-30T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Rain And Snow Showers",
-      "startTime": "2026-12-30T13:00:00-08:00",
-      "temperature": 42,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Rain and snow showers. Cloudy, with a low around 28. Southwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
       "endTime": "2026-12-31T06:00:00-08:00",
       "name": "Tonight",
@@ -75,7 +66,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Snow showers. Cloudy, with a low around 21. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+      "detailedForecast": "Snow showers. Cloudy, with a low around 21. Southwest wind 15 to 25 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
       "endTime": "2027-01-02T06:00:00-08:00",
       "name": "Friday Night",
       "shortForecast": "Snow Showers",
@@ -84,7 +75,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Snow showers likely before 4pm. Partly sunny, with a high near 35. New snow accumulation of around one inch possible.",
+      "detailedForecast": "Snow showers likely before 4pm. Partly sunny, with a high near 35. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
       "endTime": "2027-01-02T18:00:00-08:00",
       "name": "Saturday",
       "shortForecast": "Snow Showers Likely",
@@ -153,6 +144,15 @@
       "shortForecast": "Partly Cloudy",
       "startTime": "2027-01-05T18:00:00-08:00",
       "temperature": 24,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 51.",
+      "endTime": "2027-01-06T18:00:00-08:00",
+      "name": "Wednesday",
+      "shortForecast": "Sunny",
+      "startTime": "2027-01-06T06:00:00-08:00",
+      "temperature": 51,
       "temperatureUnit": "F"
     }
   ],
