@@ -30,18 +30,9 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow showers and a slight chance of thunderstorms. Cloudy, with a low around 25. Southwest wind around 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
-      "endTime": "2026-12-31T06:00:00-08:00",
-      "name": "Overnight",
-      "shortForecast": "Snow Showers",
-      "startTime": "2026-12-31T04:00:00-08:00",
-      "temperature": 25,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Snow showers and a slight chance of thunderstorms before 7am, then snow. Cloudy, with a high near 33. Southwest wind 5 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 18 to 24 inches possible.",
       "endTime": "2026-12-31T18:00:00-08:00",
-      "name": "Thursday",
+      "name": "Today",
       "shortForecast": "Snow Showers then Heavy Snow",
       "startTime": "2026-12-31T06:00:00-08:00",
       "temperature": 33,
@@ -50,7 +41,7 @@
     {
       "detailedForecast": "Snow. Cloudy, with a low around 19. Southwest wind 0 to 5 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 14 inches possible.",
       "endTime": "2027-01-01T06:00:00-08:00",
-      "name": "Thursday Night",
+      "name": "Tonight",
       "shortForecast": "Heavy Snow",
       "startTime": "2026-12-31T18:00:00-08:00",
       "temperature": 19,
@@ -84,7 +75,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Snow likely after 4am. Partly cloudy, with a low around 11. New snow accumulation of around one inch possible.",
+      "detailedForecast": "Snow likely after 4am. Partly cloudy, with a low around 11. Southwest wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
       "endTime": "2027-01-03T06:00:00-08:00",
       "name": "Saturday Night",
       "shortForecast": "Partly Cloudy then Light Snow Likely",
@@ -153,6 +144,15 @@
       "shortForecast": "Chance Rain And Snow",
       "startTime": "2027-01-06T06:00:00-08:00",
       "temperature": 45,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of rain before 7pm, then a chance of snow. Mostly cloudy, with a low around 26. New snow accumulation of less than one inch possible.",
+      "endTime": "2027-01-07T06:00:00-08:00",
+      "name": "Wednesday Night",
+      "shortForecast": "Chance Light Snow",
+      "startTime": "2027-01-06T18:00:00-08:00",
+      "temperature": 26,
       "temperatureUnit": "F"
     }
   ],
