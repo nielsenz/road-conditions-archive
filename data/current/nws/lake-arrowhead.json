@@ -21,10 +21,10 @@
     {
       "ends": "2027-01-02T08:00:00-08:00",
       "event": "Flood Watch",
-      "expires": "2026-12-31T05:00:00-08:00",
-      "headline": "Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.001.1",
-      "onset": "2026-12-30T22:00:00-08:00",
+      "expires": "2026-12-31T14:30:00-08:00",
+      "headline": "Flood Watch issued December 31 at 1:44AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.b407c54aa0a5cd132aae3b5287cbac8890129eb2.001.1",
+      "onset": "2026-12-31T01:44:00-08:00",
       "severity": "Severe"
     },
     {
@@ -43,7 +43,7 @@
       "endTime": "2026-12-31T06:00:00-08:00",
       "name": "Tonight",
       "shortForecast": "Rain Showers",
-      "startTime": "2026-12-30T21:00:00-08:00",
+      "startTime": "2026-12-30T18:00:00-08:00",
       "temperature": 42,
       "temperatureUnit": "F"
     },
