@@ -28,12 +28,12 @@
       "severity": "Severe"
     },
     {
-      "ends": "2026-12-31T13:00:00-08:00",
-      "event": "Wind Advisory",
-      "expires": "2026-12-31T13:00:00-08:00",
-      "headline": "Wind Advisory issued December 31 at 1:39AM PST until December 31 at 1:00PM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.ec2c67ab7f5ba93406be957e999c999ebfee022e.005.1",
-      "onset": "2026-12-31T01:39:00-08:00",
+      "ends": null,
+      "event": "Special Weather Statement",
+      "expires": "2026-12-31T13:45:00-08:00",
+      "headline": "Special Weather Statement issued December 31 at 1:02PM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
+      "onset": "2026-12-31T13:02:00-08:00",
       "severity": "Moderate"
     }
   ],
