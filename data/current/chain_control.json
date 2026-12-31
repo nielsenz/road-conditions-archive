@@ -2837,7 +2837,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "West",
       "elevation_ft": 5974.0,
       "id": "9-MNO-182-12.651-W-M77",
@@ -2847,8 +2847,8 @@
       "lon": -119.16148,
       "raw_status": null,
       "route": "SR-182",
-      "status": "R-1",
-      "status_changed_at": "2026-12-30T14:47:56+00:00"
+      "status": "R-0",
+      "status_changed_at": "2026-12-31T01:06:40+00:00"
     },
     {
       "county": "Mono",
