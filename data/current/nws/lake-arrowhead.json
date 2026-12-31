@@ -19,6 +19,15 @@
       "severity": "Severe"
     },
     {
+      "ends": "2027-01-01T04:00:00-08:00",
+      "event": "Wind Advisory",
+      "expires": "2026-12-31T21:15:00-08:00",
+      "headline": "Wind Advisory issued December 31 at 1:11PM PST until January 1 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.7d4f3b8502ec2b0c2104544506d0d2b636d79d30.002.2",
+      "onset": "2026-12-31T13:11:00-08:00",
+      "severity": "Moderate"
+    },
+    {
       "ends": "2027-01-02T08:00:00-08:00",
       "event": "Flood Watch",
       "expires": "2026-12-31T14:30:00-08:00",
