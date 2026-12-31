@@ -3,15 +3,6 @@
     {
       "ends": null,
       "event": "Avalanche Warning",
-      "expires": "2026-12-31T07:00:00-08:00",
-      "headline": "Avalanche Warning issued December 30 at 5:49AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.3c98b500339f5e2e95c6b9b308ceee328df13387.001.1",
-      "onset": "2026-12-30T05:49:00-08:00",
-      "severity": "Unknown"
-    },
-    {
-      "ends": null,
-      "event": "Avalanche Warning",
       "expires": "2027-01-01T07:00:00-08:00",
       "headline": "Avalanche Warning issued December 31 at 5:58AM PST by NWS Reno NV",
       "id": "urn:oid:2.49.0.1.840.0.863848596be027eff9381876fa1c249573f5d69d.001.1",
