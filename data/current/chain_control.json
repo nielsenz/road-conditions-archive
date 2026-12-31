@@ -1832,7 +1832,7 @@
     },
     {
       "county": "Inyo",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "East",
       "elevation_ft": 4685.0,
       "id": "9-INY-168-23.2-E-H40",
@@ -1842,12 +1842,12 @@
       "lon": -118.234716,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-1",
-      "status_changed_at": "2026-12-30T12:58:16+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-31T00:14:12+00:00"
     },
     {
       "county": "Inyo",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "West",
       "elevation_ft": 5895.0,
       "id": "9-INY-168-36.58-W-H41",
@@ -1857,12 +1857,12 @@
       "lon": -118.109657,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-1",
-      "status_changed_at": "2026-12-30T12:58:16+00:00"
+      "status": "R-2",
+      "status_changed_at": "2026-12-31T00:14:12+00:00"
     },
     {
       "county": "Inyo",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "West",
       "elevation_ft": 5226.0,
       "id": "9-INY-168-45-W-H43",
@@ -1872,8 +1872,8 @@
       "lon": -117.994366,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-0",
-      "status_changed_at": "2026-11-20T19:53:53+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-31T00:13:59+00:00"
     },
     {
       "county": "Inyo",
@@ -2807,7 +2807,7 @@
     },
     {
       "county": "Mono",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "West",
       "elevation_ft": 5072.0,
       "id": "9-MNO-168-1.24-W-H42",
@@ -2817,8 +2817,8 @@
       "lon": -117.914093,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-0",
-      "status_changed_at": "2026-11-20T19:53:53+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-31T00:13:59+00:00"
     },
     {
       "county": "Mono",
