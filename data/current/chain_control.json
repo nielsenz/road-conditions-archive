@@ -3032,7 +3032,7 @@
     },
     {
       "county": "Mono",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "South",
       "elevation_ft": 5780.0,
       "id": "9-MNO-395-103.2-S-D91",
@@ -3042,8 +3042,8 @@
       "lon": -119.46057,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-0",
-      "status_changed_at": "2026-12-30T19:34:04+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-31T04:53:30+00:00"
     },
     {
       "county": "Mono",
@@ -3572,7 +3572,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "North",
       "elevation_ft": 6853.0,
       "id": "9-MNO-395-R 6.1-N-D04",
@@ -3582,8 +3582,8 @@
       "lon": -118.63162,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-2",
-      "status_changed_at": "2026-12-30T23:17:44+00:00"
+      "status": "R-1",
+      "status_changed_at": "2026-12-31T04:53:30+00:00"
     },
     {
       "county": "Mono",
@@ -3598,7 +3598,7 @@
       "raw_status": null,
       "route": "US-395",
       "status": "R-1",
-      "status_changed_at": "2026-12-30T03:32:16+00:00"
+      "status_changed_at": "2026-12-31T04:53:30+00:00"
     },
     {
       "county": "Mono",
