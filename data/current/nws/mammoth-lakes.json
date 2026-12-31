@@ -23,9 +23,9 @@
     {
       "detailedForecast": "Snow showers and a slight chance of thunderstorms. Cloudy, with a low around 25. Southwest wind 20 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 14 inches possible.",
       "endTime": "2026-12-31T06:00:00-08:00",
-      "name": "Overnight",
+      "name": "Tonight",
       "shortForecast": "Snow Showers",
-      "startTime": "2026-12-31T00:00:00-08:00",
+      "startTime": "2026-12-30T23:00:00-08:00",
       "temperature": 25,
       "temperatureUnit": "F"
     },
