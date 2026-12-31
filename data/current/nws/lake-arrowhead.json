@@ -39,11 +39,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Rain showers. Cloudy, with a low around 41. South wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+      "detailedForecast": "Rain showers. Cloudy, with a low around 41. South wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
       "endTime": "2026-12-31T06:00:00-08:00",
       "name": "Overnight",
       "shortForecast": "Rain Showers",
-      "startTime": "2026-12-31T03:00:00-08:00",
+      "startTime": "2026-12-31T04:00:00-08:00",
       "temperature": 41,
       "temperatureUnit": "F"
     },
