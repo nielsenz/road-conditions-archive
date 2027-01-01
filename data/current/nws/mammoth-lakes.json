@@ -2,12 +2,12 @@
   "alerts": [
     {
       "ends": "2027-01-02T04:00:00-08:00",
-      "event": "Blizzard Warning",
-      "expires": "2027-01-01T17:30:00-08:00",
-      "headline": "Blizzard Warning issued December 31 at 2:04PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.7d3285cd71c05363da4581b63b17b297a062d9a0.003.1",
-      "onset": "2026-12-31T14:04:00-08:00",
-      "severity": "Extreme"
+      "event": "Winter Storm Warning",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.002.2",
+      "onset": "2027-01-01T00:19:00-08:00",
+      "severity": "Severe"
     },
     {
       "ends": null,
