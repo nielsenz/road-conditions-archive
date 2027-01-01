@@ -21,10 +21,10 @@
     {
       "ends": "2027-01-01T13:00:00-08:00",
       "event": "Wind Advisory",
-      "expires": "2027-01-01T05:00:00-08:00",
-      "headline": "Wind Advisory issued December 31 at 2:37PM PST until January 1 at 1:00PM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.60498a99d4a3093539ae8370122edf1edf716752.002.1",
-      "onset": "2026-12-31T14:37:00-08:00",
+      "expires": "2027-01-01T13:00:00-08:00",
+      "headline": "Wind Advisory issued January 1 at 2:23AM PST until January 1 at 1:00PM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.73871a49aec103edcaab3c0b0538989b63b509d6.001.1",
+      "onset": "2027-01-01T02:23:00-08:00",
       "severity": "Moderate"
     },
     {
