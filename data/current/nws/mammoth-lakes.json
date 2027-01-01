@@ -39,15 +39,6 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow. Cloudy, with a high near 33. Southwest wind around 5 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-      "endTime": "2026-12-31T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Snow",
-      "startTime": "2026-12-31T16:00:00-08:00",
-      "temperature": 33,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Snow. Cloudy, with a low around 18. West wind 0 to 5 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
       "endTime": "2027-01-01T06:00:00-08:00",
       "name": "Tonight",
@@ -93,7 +84,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Snow. Cloudy, with a high near 34. New snow accumulation of 5 to 9 inches possible.",
+      "detailedForecast": "Snow. Cloudy, with a high near 34. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
       "endTime": "2027-01-03T18:00:00-08:00",
       "name": "Sunday",
       "shortForecast": "Snow",
@@ -162,6 +153,15 @@
       "shortForecast": "Chance Light Snow",
       "startTime": "2027-01-06T18:00:00-08:00",
       "temperature": 26,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "A chance of snow before 5pm. Partly sunny, with a high near 41. New snow accumulation of 1 to 2 inches possible.",
+      "endTime": "2027-01-07T18:00:00-08:00",
+      "name": "Thursday",
+      "shortForecast": "Chance Light Snow",
+      "startTime": "2027-01-07T06:00:00-08:00",
+      "temperature": 41,
       "temperatureUnit": "F"
     }
   ],
