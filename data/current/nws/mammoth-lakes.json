@@ -19,12 +19,21 @@
       "severity": "Unknown"
     },
     {
+      "ends": "2027-01-03T22:00:00-08:00",
+      "event": "Winter Storm Watch",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "headline": "Winter Storm Watch issued January 1 at 1:00PM PST until January 3 at 10:00PM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.002.1",
+      "onset": "2027-01-02T22:00:00-08:00",
+      "severity": "Severe"
+    },
+    {
       "ends": "2027-01-02T04:00:00-08:00",
       "event": "Winter Storm Warning",
-      "expires": "2027-01-02T04:00:00-08:00",
-      "headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.002.2",
-      "onset": "2027-01-01T00:19:00-08:00",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "headline": "Winter Storm Warning issued January 1 at 1:00PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.002.2",
+      "onset": "2027-01-01T13:00:00-08:00",
       "severity": "Severe"
     }
   ],
