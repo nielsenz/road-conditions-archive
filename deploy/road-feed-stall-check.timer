@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the road feed stall check every 5 minutes
+
+[Timer]
+OnBootSec=8min
+OnUnitActiveSec=5min
+AccuracySec=15s
+Unit=road-feed-stall-check.service
+
+[Install]
+WantedBy=timers.target

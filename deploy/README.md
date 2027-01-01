@@ -30,3 +30,18 @@ Set `PRIMARY_BASE = "https://roads.bigbearmap.com/current/"` (leaving `FALLBACK_
 
 ## 5. Turn off the GitHub Actions cron (only after step 3–4 are verified)
 Remove the `schedule:` block from `.github/workflows/collect.yml` (keeping `workflow_dispatch:` for manual runs).
+
+## 6. Stall check
+`road-feed-stall-check.timer` runs `deploy/stall_check.py` every 5 minutes. It fails when a
+published file is unreachable or more than 25 minutes old.
+```bash
+cd /opt/road-conditions-archive
+cp deploy/road-feed-stall-check.{service,timer} /etc/systemd/system/
+install -m 640 -g roadcond /dev/null /etc/default/road-feed-stall-check   # first install only
+systemctl daemon-reload && systemctl enable --now road-feed-stall-check.timer
+journalctl -u road-feed-stall-check -n 5
+```
+To be alerted, create a healthchecks.io check (period 5 minutes, grace 20) and put
+`STALL_PING_URL=https://hc-ping.com/<uuid>` in `/etc/default/road-feed-stall-check`. Keep it
+separate from the collector's `HEALTHCHECK_URL`, whose success pings would clear a stall
+alert. Without a URL, failures appear only in the journal and `systemctl --failed`.
