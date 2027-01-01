@@ -39,15 +39,6 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Rain showers. Cloudy, with a high near 45. South wind 20 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible.",
-      "endTime": "2026-12-31T18:00:00-08:00",
-      "name": "This Afternoon",
-      "shortForecast": "Rain Showers",
-      "startTime": "2026-12-31T12:00:00-08:00",
-      "temperature": 45,
-      "temperatureUnit": "F"
-    },
-    {
       "detailedForecast": "Rain showers. Cloudy, with a low around 41. South wind 20 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 3 and 4 inches possible.",
       "endTime": "2027-01-01T06:00:00-08:00",
       "name": "Tonight",
@@ -84,7 +75,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "Partly cloudy, with a low around 27.",
+      "detailedForecast": "Partly cloudy, with a low around 27. South wind 0 to 10 mph.",
       "endTime": "2027-01-03T06:00:00-08:00",
       "name": "Saturday Night",
       "shortForecast": "Partly Cloudy",
@@ -93,7 +84,7 @@
       "temperatureUnit": "F"
     },
     {
-      "detailedForecast": "A chance of rain showers after 4pm. Partly sunny, with a high near 37.",
+      "detailedForecast": "A chance of rain showers after 4pm. Partly sunny, with a high near 37. Chance of precipitation is 30%.",
       "endTime": "2027-01-03T18:00:00-08:00",
       "name": "Sunday",
       "shortForecast": "Partly Sunny then Chance Rain Showers",
@@ -162,6 +153,15 @@
       "shortForecast": "Mostly Clear",
       "startTime": "2027-01-06T18:00:00-08:00",
       "temperature": 41,
+      "temperatureUnit": "F"
+    },
+    {
+      "detailedForecast": "Sunny, with a high near 49.",
+      "endTime": "2027-01-07T18:00:00-08:00",
+      "name": "Thursday",
+      "shortForecast": "Sunny",
+      "startTime": "2027-01-07T06:00:00-08:00",
+      "temperature": 49,
       "temperatureUnit": "F"
     }
   ],
