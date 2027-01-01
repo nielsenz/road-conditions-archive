@@ -17,33 +17,6 @@
       "id": "urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.002.2",
       "onset": "2027-01-01T00:19:00-08:00",
       "severity": "Severe"
-    },
-    {
-      "ends": null,
-      "event": "Avalanche Warning",
-      "expires": "2027-01-01T07:00:00-08:00",
-      "headline": "Avalanche Warning issued December 31 at 5:58AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.863848596be027eff9381876fa1c249573f5d69d.001.1",
-      "onset": "2026-12-31T05:58:00-08:00",
-      "severity": "Unknown"
-    },
-    {
-      "ends": null,
-      "event": "Avalanche Warning",
-      "expires": "2027-01-01T07:00:00-08:00",
-      "headline": "Avalanche Warning issued December 31 at 7:54AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.a1640a0fcff3b5554855f74b19abc92c6e6c11e7.001.1",
-      "onset": "2026-12-31T07:54:00-08:00",
-      "severity": "Unknown"
-    },
-    {
-      "ends": null,
-      "event": "Avalanche Warning",
-      "expires": "2027-01-01T07:00:00-08:00",
-      "headline": "Avalanche Warning issued December 31 at 5:58AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.a31c80dae3d609ac52cf160c5261816230bc0d02.001.1",
-      "onset": "2026-12-31T05:58:00-08:00",
-      "severity": "Unknown"
     }
   ],
   "forecast": [
