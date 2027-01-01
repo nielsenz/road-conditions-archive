@@ -1,6 +1,24 @@
 {
   "alerts": [
     {
+      "ends": "2027-01-02T04:00:00-08:00",
+      "event": "Winter Storm Warning",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "headline": "Winter Storm Warning issued January 1 at 3:58PM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.004.1",
+      "onset": "2027-01-01T15:58:00-08:00",
+      "severity": "Severe"
+    },
+    {
+      "ends": "2027-01-03T22:00:00-08:00",
+      "event": "Winter Storm Watch",
+      "expires": "2027-01-02T16:00:00-08:00",
+      "headline": "Winter Storm Watch issued January 1 at 3:58PM PST until January 3 at 10:00PM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.0bf0fadb1b1fa34e5de4a915e9c7e8fbfb7bab92.004.2",
+      "onset": "2027-01-02T22:00:00-08:00",
+      "severity": "Severe"
+    },
+    {
       "ends": null,
       "event": "Avalanche Warning",
       "expires": "2027-01-02T07:00:00-08:00",
@@ -17,33 +35,15 @@
       "id": "urn:oid:2.49.0.1.840.0.658257ffc8150be073675ff18205a5c6c0fc3e6a.001.1",
       "onset": "2027-01-01T05:57:00-08:00",
       "severity": "Unknown"
-    },
-    {
-      "ends": "2027-01-03T22:00:00-08:00",
-      "event": "Winter Storm Watch",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "headline": "Winter Storm Watch issued January 1 at 1:00PM PST until January 3 at 10:00PM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.002.1",
-      "onset": "2027-01-02T22:00:00-08:00",
-      "severity": "Severe"
-    },
-    {
-      "ends": "2027-01-02T04:00:00-08:00",
-      "event": "Winter Storm Warning",
-      "expires": "2027-01-02T16:00:00-08:00",
-      "headline": "Winter Storm Warning issued January 1 at 1:00PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "id": "urn:oid:2.49.0.1.840.0.dd539c6ad8b419d65d1bfabfc9d87a32a7ee98e0.002.2",
-      "onset": "2027-01-01T13:00:00-08:00",
-      "severity": "Severe"
     }
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow showers and a slight chance of thunderstorms before 1pm, then snow. Cloudy, with a high near 33. South wind around 5 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
+      "detailedForecast": "Snow. Cloudy, with a high near 33. South wind around 5 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
       "endTime": "2027-01-01T18:00:00-08:00",
       "name": "New Year's Day",
-      "shortForecast": "Snow Showers",
-      "startTime": "2027-01-01T11:00:00-08:00",
+      "shortForecast": "Snow",
+      "startTime": "2027-01-01T15:00:00-08:00",
       "temperature": 33,
       "temperatureUnit": "F"
     },
@@ -165,7 +165,7 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2027-01-01T18:30:40+00:00",
+  "forecast_updated_at": "2027-01-01T23:30:39+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
