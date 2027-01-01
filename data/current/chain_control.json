@@ -2222,7 +2222,7 @@
     },
     {
       "county": "Inyo",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "North",
       "elevation_ft": 4517.0,
       "id": "9-INY-395-R 128.1-N-I22",
@@ -2232,8 +2232,8 @@
       "lon": -118.57183,
       "raw_status": null,
       "route": "US-395",
-      "status": "R-0",
-      "status_changed_at": "2026-11-19T16:01:01+00:00"
+      "status": "R-1",
+      "status_changed_at": "2027-01-01T08:09:18+00:00"
     },
     {
       "county": "Inyo",
