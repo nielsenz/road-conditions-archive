@@ -2430,7 +2430,7 @@
       "nearby": "Bishop",
       "route": "US-395",
       "starts_at": "2027-01-01T17:01:00+00:00",
-      "state": "scheduled",
+      "state": "in_effect",
       "to": "Route 395/203 Grade Separation",
       "total_lanes": "4",
       "type": "Full",
