@@ -39,11 +39,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "A slight chance of thunderstorms and rain and snow showers before 7am, then a chance of thunderstorms and rain and snow showers between 7am and 10am, then a chance of thunderstorms and rain and snow showers between 10am and 1pm, then a slight chance of thunderstorms and rain and snow showers. Cloudy, with a high near 41. South wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+      "detailedForecast": "A chance of thunderstorms and rain and snow showers before 10am, then a chance of thunderstorms and rain and snow showers between 10am and 1pm, then a slight chance of thunderstorms and rain and snow showers. Cloudy, with a high near 41. South wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
       "endTime": "2027-01-01T18:00:00-08:00",
       "name": "New Year's Day",
-      "shortForecast": "Slight Chance T-storms",
-      "startTime": "2027-01-01T06:00:00-08:00",
+      "shortForecast": "Chance T-storms",
+      "startTime": "2027-01-01T07:00:00-08:00",
       "temperature": 41,
       "temperatureUnit": "F"
     },
