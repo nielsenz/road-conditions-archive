@@ -1832,7 +1832,7 @@
     },
     {
       "county": "Inyo",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "East",
       "elevation_ft": 4685.0,
       "id": "9-INY-168-23.2-E-H40",
@@ -1842,12 +1842,12 @@
       "lon": -118.234716,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T11:14:29+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-01T12:11:17+00:00"
     },
     {
       "county": "Inyo",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 5895.0,
       "id": "9-INY-168-36.58-W-H41",
@@ -1857,12 +1857,12 @@
       "lon": -118.109657,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T11:14:29+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-01T12:11:17+00:00"
     },
     {
       "county": "Inyo",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 5226.0,
       "id": "9-INY-168-45-W-H43",
@@ -1872,8 +1872,8 @@
       "lon": -117.994366,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T11:14:29+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-01T12:11:17+00:00"
     },
     {
       "county": "Inyo",
@@ -2807,7 +2807,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 5072.0,
       "id": "9-MNO-168-1.24-W-H42",
@@ -2817,8 +2817,8 @@
       "lon": -117.914093,
       "raw_status": null,
       "route": "SR-168",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T11:14:29+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-01T12:11:17+00:00"
     },
     {
       "county": "Mono",
@@ -3647,7 +3647,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "South",
       "elevation_ft": 5387.0,
       "id": "9-MNO-6-25.5-S-M65",
@@ -3657,12 +3657,12 @@
       "lon": -118.475688,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-1",
-      "status_changed_at": "2027-01-01T09:11:20+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-01T12:12:16+00:00"
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 5419.0,
       "id": "9-MNO-6-26.1-N-M66",
@@ -3672,12 +3672,12 @@
       "lon": -118.477608,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-1",
-      "status_changed_at": "2027-01-01T04:45:52+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-01T12:12:16+00:00"
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "South",
       "elevation_ft": 6010.0,
       "id": "9-MNO-6-32.29-S-M67",
@@ -3687,8 +3687,8 @@
       "lon": -118.435187,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-1",
-      "status_changed_at": "2026-12-31T23:49:37+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-01T12:12:16+00:00"
     },
     {
       "county": "Mono",
