@@ -10,15 +10,6 @@
       "severity": "Severe"
     },
     {
-      "ends": "2027-01-02T04:00:00-08:00",
-      "event": "Winter Storm Warning",
-      "expires": "2027-01-01T10:00:00-08:00",
-      "headline": "Winter Storm Warning issued December 31 at 9:28PM PST until January 2 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.3e3da53f7be3de06566cddac9a2ca543c4400038.001.1",
-      "onset": "2027-01-01T13:00:00-08:00",
-      "severity": "Severe"
-    },
-    {
       "ends": "2027-01-01T13:00:00-08:00",
       "event": "Wind Advisory",
       "expires": "2027-01-01T13:00:00-08:00",
@@ -34,6 +25,15 @@
       "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
       "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
       "onset": "2027-01-01T00:52:00-08:00",
+      "severity": "Severe"
+    },
+    {
+      "ends": "2027-01-02T04:00:00-08:00",
+      "event": "Winter Storm Warning",
+      "expires": "2027-01-01T14:30:00-08:00",
+      "headline": "Winter Storm Warning issued January 1 at 5:21AM PST until January 2 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.c7644c03fc62b746cffdfd9e5f17b0a1f47c414d.001.1",
+      "onset": "2027-01-01T13:00:00-08:00",
       "severity": "Severe"
     }
   ],
