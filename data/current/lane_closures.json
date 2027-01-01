@@ -2185,6 +2185,27 @@
       "work": "Emergency Work"
     },
     {
+      "begin_postmile": 37.848,
+      "direction": "East / West",
+      "end_indefinite": false,
+      "end_postmile": 36.416,
+      "ends_at": "2027-01-02T07:15:00+00:00",
+      "estimated_delay": "Not Reported",
+      "from": "Route 18",
+      "id": "T138CA-0001-2027-01-01-11:15:00",
+      "lanes_closed": "All",
+      "lat": 34.228192,
+      "lon": -117.290253,
+      "nearby": "Crestline",
+      "route": "SR-138",
+      "starts_at": "2027-01-01T19:15:00+00:00",
+      "state": "in_effect",
+      "to": "Seeley Way/Kay Rd",
+      "total_lanes": "2",
+      "type": "Full",
+      "work": "Emergency Work"
+    },
+    {
       "begin_postmile": 5.97,
       "direction": "North / South",
       "end_indefinite": true,
