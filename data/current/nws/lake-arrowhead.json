@@ -39,11 +39,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Showers and thunderstorms before 1pm, then a slight chance of thunderstorms and rain and snow showers. Some of the storms could produce heavy rain. Cloudy, with a high near 45. South wind 10 to 30 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of less than half an inch possible.",
+      "detailedForecast": "Showers and thunderstorms before 1pm, then a slight chance of thunderstorms and rain and snow showers. Some of the storms could produce heavy rain. Cloudy, with a high near 45. South wind 10 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of less than half an inch possible.",
       "endTime": "2027-01-01T18:00:00-08:00",
       "name": "New Year's Day",
-      "shortForecast": "Slight Chance T-storms",
-      "startTime": "2027-01-01T12:00:00-08:00",
+      "shortForecast": "Showers And Thunderstorms",
+      "startTime": "2027-01-01T10:00:00-08:00",
       "temperature": 45,
       "temperatureUnit": "F"
     },
@@ -165,13 +165,13 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2027-01-01T19:53:15+00:00",
+  "forecast_updated_at": "2027-01-01T18:19:01+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2027-01-01T13:00:00+00:00/PT17H",
+          "2027-01-01T12:00:00+00:00/PT18H",
           100
         ],
         [
@@ -268,8 +268,8 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2027-01-01T13:00:00+00:00/PT5H",
-          20.828
+          "2027-01-01T12:00:00+00:00/PT6H",
+          24.892
         ],
         [
           "2027-01-01T18:00:00+00:00/PT6H",
@@ -397,7 +397,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2027-01-01T13:00:00+00:00/PT2H",
+          "2027-01-01T12:00:00+00:00/PT3H",
           2543.8608
         ],
         [
@@ -614,7 +614,7 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2027-01-01T13:00:00+00:00/PT5H",
+          "2027-01-01T12:00:00+00:00/PT6H",
           0
         ],
         [
@@ -738,6 +738,10 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
+        [
+          "2027-01-01T12:00:00+00:00/PT1H",
+          5.555555555555555
+        ],
         [
           "2027-01-01T13:00:00+00:00/PT3H",
           6.666666666666667
@@ -1092,7 +1096,7 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2027-01-01T13:00:00+00:00/PT1H",
+          "2027-01-01T12:00:00+00:00/PT2H",
           61.116
         ],
         [
@@ -1380,6 +1384,6 @@
   },
   "grid_elevation_m": 1665.1224,
   "grid_id": "SGX/67,81",
-  "grid_updated_at": "2027-01-01T19:53:15+00:00",
+  "grid_updated_at": "2027-01-01T18:19:01+00:00",
   "zone": "CAZ055"
 }
