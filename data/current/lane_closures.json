@@ -2269,6 +2269,27 @@
       "work": "Emergency Work"
     },
     {
+      "begin_postmile": 17.75,
+      "direction": "East / West",
+      "end_indefinite": false,
+      "end_postmile": 20.483,
+      "ends_at": "2027-01-02T00:45:00+00:00",
+      "estimated_delay": "Not Reported",
+      "from": "North of 18/138 Interchange",
+      "id": "T18CA-0001-2027-01-01-10:45:00",
+      "lanes_closed": "All",
+      "lat": 34.228005,
+      "lon": -117.289984,
+      "nearby": "Crestline",
+      "route": "SR-18",
+      "starts_at": "2027-01-01T18:45:00+00:00",
+      "state": "in_effect",
+      "to": "Crest Forest Dr",
+      "total_lanes": "2",
+      "type": "Full",
+      "work": "Emergency Work"
+    },
+    {
       "begin_postmile": 0.0,
       "direction": "East / West",
       "end_indefinite": true,
