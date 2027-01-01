@@ -1296,7 +1296,7 @@
       "nearby": "Bishop",
       "route": "SR-168",
       "starts_at": "2026-12-31T16:01:00+00:00",
-      "state": "in_effect",
+      "state": "completed",
       "to": "Fulton Street",
       "total_lanes": "3",
       "type": "Lane",
