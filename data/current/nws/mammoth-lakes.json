@@ -39,11 +39,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow. Cloudy, with a low around 18. Wind around 0 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
+      "detailedForecast": "Snow. Cloudy, with a low around 18. Northwest wind around 0 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
       "endTime": "2027-01-01T06:00:00-08:00",
-      "name": "Overnight",
+      "name": "Tonight",
       "shortForecast": "Heavy Snow",
-      "startTime": "2027-01-01T01:00:00-08:00",
+      "startTime": "2026-12-31T23:00:00-08:00",
       "temperature": 18,
       "temperatureUnit": "F"
     },
