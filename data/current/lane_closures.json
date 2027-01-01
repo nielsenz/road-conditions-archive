@@ -1555,27 +1555,6 @@
       "work": "Tree Work"
     },
     {
-      "begin_postmile": 18.309,
-      "direction": "West",
-      "end_indefinite": false,
-      "end_postmile": 18.1,
-      "ends_at": "2027-01-01T00:01:00+00:00",
-      "estimated_delay": "10",
-      "from": "Route 395 (Bishop) West",
-      "id": "P168DA-0004-2026-12-31-08:01:00",
-      "lanes_closed": "2, Auxiliary",
-      "lat": 37.361418,
-      "lon": -118.395316,
-      "nearby": "Bishop",
-      "route": "SR-168",
-      "starts_at": "2026-12-31T16:01:00+00:00",
-      "state": "completed",
-      "to": "Fulton Street",
-      "total_lanes": "3",
-      "type": "Lane",
-      "work": "Utility Work"
-    },
-    {
       "begin_postmile": 98.636,
       "direction": "West",
       "end_indefinite": false,
