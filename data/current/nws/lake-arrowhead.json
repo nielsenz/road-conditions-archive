@@ -30,10 +30,10 @@
     {
       "ends": "2027-01-02T08:00:00-08:00",
       "event": "Flood Watch",
-      "expires": "2027-01-01T04:00:00-08:00",
-      "headline": "Flood Watch issued December 31 at 2:20PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.f719a341c9777da44e4449ac9782447eddd4021a.002.1",
-      "onset": "2026-12-31T14:20:00-08:00",
+      "expires": "2027-01-01T14:00:00-08:00",
+      "headline": "Flood Watch issued January 1 at 12:52AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
+      "onset": "2027-01-01T00:52:00-08:00",
       "severity": "Severe"
     }
   ],
