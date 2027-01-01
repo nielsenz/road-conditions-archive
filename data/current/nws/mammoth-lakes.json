@@ -5,6 +5,15 @@
       "event": "Avalanche Warning",
       "expires": "2027-01-02T07:00:00-08:00",
       "headline": "Avalanche Warning issued January 1 at 5:57AM PST by NWS Reno NV",
+      "id": "urn:oid:2.49.0.1.840.0.53f63b8ff27ac990d089623b0ee7651cdfc9851c.001.1",
+      "onset": "2027-01-01T05:57:00-08:00",
+      "severity": "Unknown"
+    },
+    {
+      "ends": null,
+      "event": "Avalanche Warning",
+      "expires": "2027-01-02T07:00:00-08:00",
+      "headline": "Avalanche Warning issued January 1 at 5:57AM PST by NWS Reno NV",
       "id": "urn:oid:2.49.0.1.840.0.658257ffc8150be073675ff18205a5c6c0fc3e6a.001.1",
       "onset": "2027-01-01T05:57:00-08:00",
       "severity": "Unknown"
