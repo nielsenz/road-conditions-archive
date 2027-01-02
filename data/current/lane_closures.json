@@ -2388,7 +2388,7 @@
       "nearby": "San Bernardino",
       "route": "SR-18",
       "starts_at": "2027-01-01T18:45:00+00:00",
-      "state": "in_effect",
+      "state": "completed",
       "to": "Crest Forest Dr",
       "total_lanes": "2",
       "type": "Full",
