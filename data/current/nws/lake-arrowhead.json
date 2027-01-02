@@ -21,11 +21,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Snow showers. Mostly cloudy, with a low around 31. Southwest wind 5 to 10 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
+      "detailedForecast": "Rain and snow showers. Mostly cloudy, with a low around 31. South wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
       "endTime": "2027-01-02T06:00:00-08:00",
       "name": "Overnight",
-      "shortForecast": "Snow Showers",
-      "startTime": "2027-01-02T03:00:00-08:00",
+      "shortForecast": "Rain And Snow Showers",
+      "startTime": "2027-01-02T00:00:00-08:00",
       "temperature": 31,
       "temperatureUnit": "F"
     },
