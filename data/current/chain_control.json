@@ -1532,7 +1532,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 3999.0,
       "id": "8-SBD-330-37.7-N-36b",
@@ -1542,12 +1542,12 @@
       "lon": -117.14668,
       "raw_status": null,
       "route": "SR-330",
-      "status": "R-0",
-      "status_changed_at": "2026-12-23T02:34:17+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-02T15:36:21+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "North",
       "elevation_ft": 5649.0,
       "id": "8-SBD-330-42.5-N-36c",
@@ -1557,12 +1557,12 @@
       "lon": -117.13196,
       "raw_status": null,
       "route": "SR-330",
-      "status": "R-3",
-      "status_changed_at": "2027-01-02T02:27:10+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-02T15:36:21+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "South",
       "elevation_ft": 6043.0,
       "id": "8-SBD-330-43.9-S-36d",
@@ -1572,8 +1572,8 @@
       "lon": -117.11009,
       "raw_status": null,
       "route": "SR-330",
-      "status": "R-3",
-      "status_changed_at": "2027-01-02T02:27:10+00:00"
+      "status": "R-0",
+      "status_changed_at": "2027-01-02T15:36:21+00:00"
     },
     {
       "county": "SBd",
