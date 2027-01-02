@@ -1577,7 +1577,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "East",
       "elevation_ft": 4816.0,
       "id": "8-SBD-38-16.2-E-16a",
@@ -1587,8 +1587,8 @@
       "lon": -116.97378,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-3",
-      "status_changed_at": "2027-01-02T02:27:10+00:00"
+      "status": "R-0",
+      "status_changed_at": "2027-01-02T15:01:15+00:00"
     },
     {
       "county": "SBd",
@@ -1607,7 +1607,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "West",
       "elevation_ft": 5905.0,
       "id": "8-SBD-38-20.3-W-16b",
@@ -1617,8 +1617,8 @@
       "lon": -116.97444,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-3",
-      "status_changed_at": "2027-01-02T02:27:10+00:00"
+      "status": "R-0",
+      "status_changed_at": "2027-01-02T15:01:15+00:00"
     },
     {
       "county": "SBd",
