@@ -30,11 +30,11 @@
   ],
   "forecast": [
     {
-      "detailedForecast": "Areas of freezing fog and a slight chance of snow. Mostly cloudy, with a low around 13. Southwest wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 20%.",
+      "detailedForecast": "Areas of freezing fog. Partly cloudy, with a low around 13. Southwest wind around 10 mph, with gusts as high as 25 mph.",
       "endTime": "2027-01-02T06:00:00-08:00",
       "name": "Overnight",
       "shortForecast": "Areas Of Freezing Fog",
-      "startTime": "2027-01-02T03:00:00-08:00",
+      "startTime": "2027-01-02T04:00:00-08:00",
       "temperature": 13,
       "temperatureUnit": "F"
     },
