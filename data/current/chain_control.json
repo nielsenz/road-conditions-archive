@@ -3692,7 +3692,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
       "direction": "North",
       "elevation_ft": 4360.0,
       "id": "9-MNO-6-7-N-M62",
@@ -3702,8 +3702,8 @@
       "lon": -118.378479,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:27:50+00:00"
+      "status": "R-1",
+      "status_changed_at": "2027-01-02T04:47:57+00:00"
     },
     {
       "county": "Mono",
