@@ -1082,7 +1082,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 5623.0,
       "id": "8-SBD-18-25-N-9b",
@@ -1092,12 +1092,12 @@
       "lon": -117.18941,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:14:00+00:00"
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 5748.0,
       "id": "8-SBD-18-26.5-N-10a",
@@ -1107,12 +1107,12 @@
       "lon": -117.16929,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-0",
-      "status_changed_at": "2026-12-23T02:24:33+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:40+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6148.0,
       "id": "8-SBD-18-28-N-10b",
@@ -1122,12 +1122,12 @@
       "lon": -117.14704,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6315.0,
       "id": "8-SBD-18-29.2-S-10c",
@@ -1137,12 +1137,12 @@
       "lon": -117.13225,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6122.0,
       "id": "8-SBD-18-31.5-S-10d",
@@ -1152,12 +1152,12 @@
       "lon": -117.10938,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6079.0,
       "id": "8-SBD-18-32.1-N-11a",
@@ -1167,12 +1167,12 @@
       "lon": -117.10053,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6269.0,
       "id": "8-SBD-18-34.8-N-11b",
@@ -1182,12 +1182,12 @@
       "lon": -117.07159,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6765.0,
       "id": "8-SBD-18-37.6-N-11c",
@@ -1197,12 +1197,12 @@
       "lon": -117.03372,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6765.0,
       "id": "8-SBD-18-37.6-S-11d",
@@ -1212,12 +1212,12 @@
       "lon": -117.03372,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6778.0,
       "id": "8-SBD-18-44.3-N-13a",
@@ -1227,12 +1227,12 @@
       "lon": -116.97752,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6778.0,
       "id": "8-SBD-18-44.3-S-12",
@@ -1242,12 +1242,12 @@
       "lon": -116.97752,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6768.0,
       "id": "8-SBD-18-46.3-S-13b",
@@ -1257,12 +1257,12 @@
       "lon": -116.95024,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6778.0,
       "id": "8-SBD-18-48.4-S-13c",
@@ -1272,12 +1272,12 @@
       "lon": -116.91845,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:09+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6771.0,
       "id": "8-SBD-18-49.13-S-13d",
@@ -1287,12 +1287,12 @@
       "lon": -116.91148,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6840.0,
       "id": "8-SBD-18-50.4-S-13e",
@@ -1302,12 +1302,12 @@
       "lon": -116.88843,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 6732.0,
       "id": "8-SBD-18-55.2-N-14a",
@@ -1317,8 +1317,8 @@
       "lon": -116.83575,
       "raw_status": null,
       "route": "SR-18",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
@@ -1502,7 +1502,7 @@
     },
     {
       "county": "SBd",
-      "description": "No chain controls are in effect at this time.",
+      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
       "direction": "East",
       "elevation_ft": 6171.0,
       "id": "8-SBD-2-0-E-42",
@@ -1512,8 +1512,8 @@
       "lon": -117.65254,
       "raw_status": null,
       "route": "SR-2",
-      "status": "R-0",
-      "status_changed_at": "2026-12-02T12:14:21+00:00"
+      "status": "R-2",
+      "status_changed_at": "2027-01-02T02:01:00+00:00"
     },
     {
       "county": "SBd",
@@ -1547,7 +1547,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "North",
       "elevation_ft": 5649.0,
       "id": "8-SBD-330-42.5-N-36c",
@@ -1557,12 +1557,12 @@
       "lon": -117.13196,
       "raw_status": null,
       "route": "SR-330",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "South",
       "elevation_ft": 6043.0,
       "id": "8-SBD-330-43.9-S-36d",
@@ -1572,12 +1572,12 @@
       "lon": -117.11009,
       "raw_status": null,
       "route": "SR-330",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T21:30:39+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "East",
       "elevation_ft": 4816.0,
       "id": "8-SBD-38-16.2-E-16a",
@@ -1587,12 +1587,12 @@
       "lon": -116.97378,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T23:25:05+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "East",
       "elevation_ft": 5905.0,
       "id": "8-SBD-38-20.3-E-17a",
@@ -1602,12 +1602,12 @@
       "lon": -116.97444,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T22:40:56+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 5905.0,
       "id": "8-SBD-38-20.3-W-16b",
@@ -1617,12 +1617,12 @@
       "lon": -116.97444,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T22:40:56+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 6437.0,
       "id": "8-SBD-38-25.4-W-17b",
@@ -1632,8 +1632,8 @@
       "lon": -116.91129,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T22:40:56+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
@@ -1652,7 +1652,7 @@
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "East",
       "elevation_ft": 6811.0,
       "id": "8-SBD-38-33.3-E-17d",
@@ -1662,12 +1662,12 @@
       "lon": -116.78991,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:22:42+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "East",
       "elevation_ft": 8464.0,
       "id": "8-SBD-38-39.4-E-18a",
@@ -1677,12 +1677,12 @@
       "lon": -116.71941,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:22:42+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 8464.0,
       "id": "8-SBD-38-39.4-W-17e",
@@ -1692,12 +1692,12 @@
       "lon": -116.71941,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:22:42+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 7946.0,
       "id": "8-SBD-38-41.4-W-18b",
@@ -1707,12 +1707,12 @@
       "lon": -116.74307,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:22:42+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
-      "description": "Chains or traction devices are required on all vehicles except four wheel / all wheel drive vehicles with snow-tread tires on all four wheels.  Four wheel / all wheel drive vehicles must carry traction devices in chain control areas.",
+      "description": "Chains or traction devices are required on all vehicles, no exceptions.",
       "direction": "West",
       "elevation_ft": 7030.0,
       "id": "8-SBD-38-45.7-W-18c",
@@ -1722,8 +1722,8 @@
       "lon": -116.80593,
       "raw_status": null,
       "route": "SR-38",
-      "status": "R-2",
-      "status_changed_at": "2027-01-01T13:22:42+00:00"
+      "status": "R-3",
+      "status_changed_at": "2027-01-02T02:27:10+00:00"
     },
     {
       "county": "SBd",
