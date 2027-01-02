@@ -32,9 +32,9 @@
     {
       "detailedForecast": "Snow showers. Mostly cloudy, with a low around 20. Southwest wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
       "endTime": "2027-01-02T06:00:00-08:00",
-      "name": "Tonight",
+      "name": "Overnight",
       "shortForecast": "Snow Showers",
-      "startTime": "2027-01-01T22:00:00-08:00",
+      "startTime": "2027-01-02T00:00:00-08:00",
       "temperature": 20,
       "temperatureUnit": "F"
     },
@@ -156,13 +156,13 @@
       "temperatureUnit": "F"
     }
   ],
-  "forecast_updated_at": "2027-01-02T06:25:13+00:00",
+  "forecast_updated_at": "2027-01-02T07:55:35+00:00",
   "grid": {
     "probabilityOfPrecipitation": {
       "unit": "wmoUnit:percent",
       "values": [
         [
-          "2027-01-02T00:00:00+00:00/PT6H",
+          "2027-01-02T01:00:00+00:00/PT5H",
           100
         ],
         [
@@ -271,8 +271,8 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2027-01-02T00:00:00+00:00/PT6H",
-          28.194
+          "2027-01-02T01:00:00+00:00/PT5H",
+          23.368
         ],
         [
           "2027-01-02T06:00:00+00:00/PT6H",
@@ -408,7 +408,7 @@
       "unit": "wmoUnit:m",
       "values": [
         [
-          "2027-01-02T00:00:00+00:00/PT3H",
+          "2027-01-02T01:00:00+00:00/PT2H",
           2079.9552
         ],
         [
@@ -653,8 +653,8 @@
       "unit": "wmoUnit:mm",
       "values": [
         [
-          "2027-01-02T00:00:00+00:00/PT6H",
-          266.7
+          "2027-01-02T01:00:00+00:00/PT5H",
+          220.98
         ],
         [
           "2027-01-02T06:00:00+00:00/PT6H",
@@ -785,10 +785,6 @@
     "temperature": {
       "unit": "wmoUnit:degC",
       "values": [
-        [
-          "2027-01-02T00:00:00+00:00/PT1H",
-          1.6666666666666667
-        ],
         [
           "2027-01-02T01:00:00+00:00/PT1H",
           1.1111111111111112
@@ -1315,10 +1311,6 @@
       "unit": "wmoUnit:km_h-1",
       "values": [
         [
-          "2027-01-02T00:00:00+00:00/PT1H",
-          40.744
-        ],
-        [
           "2027-01-02T01:00:00+00:00/PT1H",
           37.04
         ],
@@ -1635,6 +1627,6 @@
   },
   "grid_elevation_m": 2122.0176,
   "grid_id": "SGX/77,79",
-  "grid_updated_at": "2027-01-02T06:25:13+00:00",
+  "grid_updated_at": "2027-01-02T07:55:35+00:00",
   "zone": "CAZ055"
 }
