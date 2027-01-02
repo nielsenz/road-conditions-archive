@@ -2458,6 +2458,27 @@
       "work": "Emergency Work"
     },
     {
+      "begin_postmile": 25.142,
+      "direction": "East / West",
+      "end_indefinite": false,
+      "end_postmile": 44.319,
+      "ends_at": "2027-01-02T16:01:00+00:00",
+      "estimated_delay": "Not Reported",
+      "from": "Arrowhead Villa Rd",
+      "id": "T18DA-0001-2027-01-01-22:01:00",
+      "lanes_closed": "All",
+      "lat": 34.235015,
+      "lon": -117.188976,
+      "nearby": "Skyforest",
+      "route": "SR-18",
+      "starts_at": "2027-01-02T06:01:00+00:00",
+      "state": "in_effect",
+      "to": "Route 38/N Shore Dr",
+      "total_lanes": "2",
+      "type": "Full",
+      "work": "Emergency Work"
+    },
+    {
       "begin_postmile": 109.839,
       "direction": "East / West",
       "end_indefinite": false,
