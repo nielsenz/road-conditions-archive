@@ -21,10 +21,10 @@
     {
       "ends": "2027-01-02T04:00:00-08:00",
       "event": "Winter Storm Warning",
-      "expires": "2027-01-01T22:30:00-08:00",
-      "headline": "Winter Storm Warning issued January 1 at 2:19PM PST until January 2 at 4:00AM PST by NWS San Diego CA",
-      "id": "urn:oid:2.49.0.1.840.0.ccbcfdea1bef38a66f2fa9b4217551a1e99b433b.001.1",
-      "onset": "2027-01-01T14:19:00-08:00",
+      "expires": "2027-01-02T04:00:00-08:00",
+      "headline": "Winter Storm Warning issued January 1 at 10:01PM PST until January 2 at 4:00AM PST by NWS San Diego CA",
+      "id": "urn:oid:2.49.0.1.840.0.3e4d9f0419027c5b4ff7f53f777d92cec969874b.001.1",
+      "onset": "2027-01-01T22:01:00-08:00",
       "severity": "Severe"
     }
   ],
