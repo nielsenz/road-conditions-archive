@@ -2493,7 +2493,7 @@
       "nearby": "Highland",
       "route": "SR-330",
       "starts_at": "2027-01-01T21:45:00+00:00",
-      "state": "in_effect",
+      "state": "completed",
       "to": "Live Oak Dr",
       "total_lanes": "2",
       "type": "Full",
