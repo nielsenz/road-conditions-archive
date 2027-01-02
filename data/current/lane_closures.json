@@ -2453,7 +2453,7 @@
       "starts_at": "2027-01-01T16:01:00+00:00",
       "state": "in_effect",
       "to": "Route 15",
-      "total_lanes": "1",
+      "total_lanes": "2",
       "type": "Full",
       "work": "Emergency Work"
     },
