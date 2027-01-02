@@ -2282,7 +2282,7 @@
     },
     {
       "county": "Inyo",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "North",
       "elevation_ft": 4146.0,
       "id": "9-INY-6-0.2-N-H62",
@@ -2292,8 +2292,8 @@
       "lon": -118.395733,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-1",
-      "status_changed_at": "2027-01-02T04:14:11+00:00"
+      "status": "R-0",
+      "status_changed_at": "2027-01-02T09:18:50+00:00"
     },
     {
       "county": "Kern",
@@ -3692,7 +3692,7 @@
     },
     {
       "county": "Mono",
-      "description": "Chains are required on all vehicles except passenger vehicles and light-duty trucks under 6,000 pounds gross weight and equipped with snow tires on at least two drive wheels.  Chains must be carried by vehicles using snow tires.  All vehicles towing trailers must have chains on one drive axle.  Trailers with brakes must have chains on at least one axle.",
+      "description": "No chain controls are in effect at this time.",
       "direction": "North",
       "elevation_ft": 4360.0,
       "id": "9-MNO-6-7-N-M62",
@@ -3702,8 +3702,8 @@
       "lon": -118.378479,
       "raw_status": null,
       "route": "US-6",
-      "status": "R-1",
-      "status_changed_at": "2027-01-02T04:47:57+00:00"
+      "status": "R-0",
+      "status_changed_at": "2027-01-02T09:18:50+00:00"
     },
     {
       "county": "Mono",
