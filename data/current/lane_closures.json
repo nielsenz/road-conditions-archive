@@ -2437,6 +2437,27 @@
       "work": "Emergency Work"
     },
     {
+      "begin_postmile": 95.79,
+      "direction": "West",
+      "end_indefinite": false,
+      "end_postmile": 96.571,
+      "ends_at": "2027-01-02T16:01:00+00:00",
+      "estimated_delay": "Not Reported",
+      "from": "7th St",
+      "id": "T18FA-0002-2027-01-01-08:01:00",
+      "lanes_closed": "All",
+      "lat": 34.536366,
+      "lon": -117.292847,
+      "nearby": "Victorville",
+      "route": "SR-18",
+      "starts_at": "2027-01-01T16:01:00+00:00",
+      "state": "in_effect",
+      "to": "Route 15",
+      "total_lanes": "1",
+      "type": "Full",
+      "work": "Emergency Work"
+    },
+    {
       "begin_postmile": 0.0,
       "direction": "East / West",
       "end_indefinite": true,
